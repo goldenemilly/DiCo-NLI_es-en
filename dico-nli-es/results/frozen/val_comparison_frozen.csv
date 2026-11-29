@@ -1,0 +1,7 @@
+,Weighted F1,SoftCons,HardCons,Macro F1,Accuracy
+baseline de rasgos (sin simetrizar),0.64,0.847,0.661,0.61,0.652
+baseline de rasgos (simetrizado),0.653,0.967,0.727,0.626,0.666
+solo embeddings (sin simetrizar),0.57,0.962,0.699,0.528,0.62
+solo embeddings (simetrizado),0.577,0.989,0.716,0.534,0.627
+embeddings + rasgos (sin simetrizar),0.569,0.951,0.678,0.528,0.615
+embeddings + rasgos (simetrizado),0.585,1.0,0.721,0.543,0.631

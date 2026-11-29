@@ -1,0 +1,72 @@
+{
+  "args": {
+    "model": "bert-base-cased",
+    "max_len": 48,
+    "batch_size": 16,
+    "epochs": 3,
+    "lr": 5e-05,
+    "lambda_cons": 0.0,
+    "seed": 17,
+    "threads": 8,
+    "tag": "final_e1_s17",
+    "results_dir": "/Users/adam/Downloads/dico-nli-en/results/encoder",
+    "time_steps": 0,
+    "dry_run": false,
+    "final": true
+  },
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_minutes": 0.7181882818539937,
+      "ce": 1.1868778025781785,
+      "cons": 0.0,
+      "raw": {
+        "wf1": 0.5592090142570847,
+        "soft": 0.6895306859205776,
+        "hard": 0.5776173285198556
+      },
+      "sym": {
+        "wf1": 0.5865022599415122,
+        "soft": 1.0,
+        "hard": 0.7509025270758123
+      }
+    },
+    {
+      "epoch": 2,
+      "train_minutes": 0.6973649024963379,
+      "ce": 0.751532929652446,
+      "cons": 0.0,
+      "raw": {
+        "wf1": 0.6666088104491237,
+        "soft": 0.6895306859205776,
+        "hard": 0.631768953068592
+      },
+      "sym": {
+        "wf1": 0.6983550297988801,
+        "soft": 0.9386281588447654,
+        "hard": 0.779783393501805
+      }
+    },
+    {
+      "epoch": 3,
+      "train_minutes": 0.707981018225352,
+      "ce": 0.411682018549532,
+      "cons": 0.0,
+      "raw": {
+        "wf1": 0.7047931828419634,
+        "soft": 0.7906137184115524,
+        "hard": 0.7003610108303249
+      },
+      "sym": {
+        "wf1": 0.701038098436194,
+        "soft": 0.8844765342960289,
+        "hard": 0.7436823104693141
+      }
+    }
+  ],
+  "entorno": {
+    "dispositivo": "Apple Silicon GPU (MPS)",
+    "torch": "2.15.0",
+    "transformers": "5.24.1"
+  }
+}

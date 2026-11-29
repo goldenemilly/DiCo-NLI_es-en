@@ -1,0 +1,9 @@
+modo,métrica,ensamble - semillas,IC95 inf,IC95 sup,excluye 0
+raw,Weighted F1,0.0132,-0.0017,0.0284,no
+raw,SoftCons,0.0182,-0.0092,0.0457,no
+raw,HardCons,0.02,0.0,0.0424,no
+raw,F1 NEGATIVE_OTHER,0.0244,-0.0194,0.0677,no
+sym,Weighted F1,0.0087,-0.0088,0.0279,no
+sym,SoftCons,-0.0055,-0.0206,0.0075,no
+sym,HardCons,0.0055,-0.013,0.025,no
+sym,F1 NEGATIVE_OTHER,0.0098,-0.0364,0.0577,no

@@ -1,0 +1,21 @@
+# Entornos virtuales y cachés de Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Sistema operativo
+.DS_Store
+
+# Datos oficiales de la competencia (no versionar los CSV crudos; SÍ se conserva data/splits/val_pair_ids.csv)
+data/*.csv
+data/*.tsv
+
+# Embeddings congelados pesados (se regeneran con dico_nli_frozen_embeddings.ipynb)
+results/frozen/*.npz
+
+# Checkpoints de modelos si llegaran a guardarse
+*.bin
+*.safetensors
+*.pt

@@ -1,0 +1,228 @@
+instance_id,text1,text2,label,pred
+dico_phrasis_0000004__es-es__flipped,leyes antiprotestas,ley antiprotestas,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000004__es-es__original,ley antiprotestas,leyes antiprotestas,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000021__es-es__flipped,Seis muertos,Un muerto,FORWARD_ENTAILMENT,BACKWARD_ENTAILMENT
+dico_phrasis_0000021__es-es__original,Un muerto,Seis muertos,BACKWARD_ENTAILMENT,FORWARD_ENTAILMENT
+dico_phrasis_0000070__es-es__flipped,enorme manifestación por la democracia,marcha por la democracia,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000070__es-es__original,marcha por la democracia,enorme manifestación por la democracia,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000078__es-es__flipped,en una ciudad afgana,en Afganistán,FORWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0000078__es-es__original,en Afganistán,en una ciudad afgana,BACKWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0000087__es-es__flipped,como asesor de seguridad nacional,como su asesor de seguridad,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000087__es-es__original,como su asesor de seguridad,como asesor de seguridad nacional,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000185__es-es__flipped,Tres niñas,La niña,FORWARD_ENTAILMENT,BACKWARD_ENTAILMENT
+dico_phrasis_0000185__es-es__original,La niña,Tres niñas,BACKWARD_ENTAILMENT,FORWARD_ENTAILMENT
+dico_phrasis_0000198__es-es__flipped,una barra de chocolate,una golosina en barra,FORWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0000198__es-es__original,una golosina en barra,una barra de chocolate,BACKWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0000223__es-es__flipped,de un toro marrón,mientras un toro,FORWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0000223__es-es__original,mientras un toro,de un toro marrón,BACKWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0000277__es-es__flipped,accidente cerebrovascular,problema de salud,FORWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0000277__es-es__original,problema de salud,accidente cerebrovascular,BACKWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0000279__es-es__flipped,11 niños afganos,dos niños afganos,FORWARD_ENTAILMENT,BACKWARD_ENTAILMENT
+dico_phrasis_0000279__es-es__original,dos niños afganos,11 niños afganos,BACKWARD_ENTAILMENT,FORWARD_ENTAILMENT
+dico_phrasis_0000283__es-es__flipped,simpatizantes de los Hermanos Musulmanes,simpatizante de los Hermanos Musulmanes,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000283__es-es__original,simpatizante de los Hermanos Musulmanes,simpatizantes de los Hermanos Musulmanes,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000345__es-es__flipped,después de Zimmerman,George Zimmerman,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000345__es-es__original,George Zimmerman,después de Zimmerman,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000350__es-es__flipped,de todas las personas,entre 8 y 10 personas,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000350__es-es__original,entre 8 y 10 personas,de todas las personas,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000375__es-es__flipped,hacer una declaración,hablar,FORWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0000375__es-es__original,hablar,hacer una declaración,BACKWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0000405__es-es__flipped,en mítines de Morsi,en un mitin de Morsi,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000405__es-es__original,en un mitin de Morsi,en mítines de Morsi,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000432__es-es__flipped,con un top negro y un collar,con un collar grande,FORWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0000432__es-es__original,con un collar grande,con un top negro y un collar,BACKWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0000447__es-es__flipped,Cuatro personas,Dos personas,FORWARD_ENTAILMENT,BACKWARD_ENTAILMENT
+dico_phrasis_0000447__es-es__original,Dos personas,Cuatro personas,BACKWARD_ENTAILMENT,FORWARD_ENTAILMENT
+dico_phrasis_0000452__es-es__flipped,Un perro pequeño de color naranja y blanco,Un perro de color marrón y blanco,FORWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0000452__es-es__original,Un perro de color marrón y blanco,Un perro pequeño de color naranja y blanco,BACKWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0000487__es-es__flipped,en ramas,en la rama,FORWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0000487__es-es__original,en la rama,en ramas,BACKWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0000497__es-es__flipped,de alguna pista de aterrizaje,desde el aeropuerto,FORWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0000497__es-es__original,desde el aeropuerto,de alguna pista de aterrizaje,BACKWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0000561__es-es__flipped,Un perro blanco,Un animal blanco,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000561__es-es__original,Un animal blanco,Un perro blanco,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000562__es-es__flipped,junto a una ventana,la ventana,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000562__es-es__original,la ventana,junto a una ventana,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000632__es-es__flipped,con sus trenes de aterrizaje,con su tren de aterrizaje,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000632__es-es__original,con su tren de aterrizaje,con sus trenes de aterrizaje,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000711__es-es__flipped,de sobornar,sobornar,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0000711__es-es__original,sobornar,de sobornar,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0000712__es-es__flipped,la suite de software de productividad de Microsoft,Microsoft Office,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0000712__es-es__original,Microsoft Office,la suite de software de productividad de Microsoft,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0000721__es-es__flipped,rabino Ovadia Yosef,Ovadia Yosef,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0000721__es-es__original,Ovadia Yosef,rabino Ovadia Yosef,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0000725__es-es__flipped,para una imagen,Para una fotografía,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0000725__es-es__original,Para una fotografía,para una imagen,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0000726__es-es__flipped,Un niño pequeño,Un niño de corta edad,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0000726__es-es__original,Un niño de corta edad,Un niño pequeño,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0000729__es-es__flipped,Una mujer,Una mujer adulta,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0000729__es-es__original,Una mujer adulta,Una mujer,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0000733__es-es__flipped,por la hierba,a través de la zona de césped,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0000733__es-es__original,a través de la zona de césped,por la hierba,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0000752__es-es__flipped,sumergido en el agua,en el agua,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0000752__es-es__original,en el agua,sumergido en el agua,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0000788__es-es__flipped,al revés,invertido,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0000788__es-es__original,invertido,al revés,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0000801__es-es__flipped,hacia la costa,en dirección a la línea de costa,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0000801__es-es__original,en dirección a la línea de costa,hacia la costa,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0000811__es-es__flipped,en una playa,en una orilla,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0000811__es-es__original,en una orilla,en una playa,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0000817__es-es__flipped,sobre rocas junto al agua,en una costa rocosa,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0000817__es-es__original,en una costa rocosa,sobre rocas junto al agua,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0000875__es-es__flipped,caer enfermo,enfermo,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0000875__es-es__original,enfermo,caer enfermo,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0000876__es-es__flipped,Dos periodistas franceses,2 periodistas franceses,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0000876__es-es__original,2 periodistas franceses,Dos periodistas franceses,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0000896__es-es__flipped,EE. UU.,Estados Unidos,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0000896__es-es__original,Estados Unidos,EE. UU.,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0000906__es-es__flipped,en la nueva constitución,en la constitución recién adoptada del país,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0000906__es-es__original,en la constitución recién adoptada del país,en la nueva constitución,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0000931__es-es__flipped,cerca de la embajada iraní,en las inmediaciones de la embajada de Irán,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0000931__es-es__original,en las inmediaciones de la embajada de Irán,cerca de la embajada iraní,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0000939__es-es__flipped,por un juez,emitido por un juez,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0000939__es-es__original,emitido por un juez,por un juez,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0000942__es-es__flipped,la Costa Este,el litoral oriental de Estados Unidos,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0000942__es-es__original,el litoral oriental de Estados Unidos,la Costa Este,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0000953__es-es__flipped,matrimonio entre personas del mismo sexo,matrimonio gay,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0000953__es-es__original,matrimonio gay,matrimonio entre personas del mismo sexo,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0000966__es-es__flipped,norte de Europa,Europa del Norte,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0000966__es-es__original,Europa del Norte,norte de Europa,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0000979__es-es__flipped,después de una protesta pro-Morsi,a las protestas pro-Morsi,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0000979__es-es__original,a las protestas pro-Morsi,después de una protesta pro-Morsi,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0000994__es-es__flipped,Vivienda de mayo,Vivienda en mayo,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0000994__es-es__original,Vivienda en mayo,Vivienda de mayo,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0001026__es-es__flipped,200 millones de USD,200 millones de dólares,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0001026__es-es__original,200 millones de dólares,200 millones de USD,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0001033__es-es__flipped,The Washington Post,el periódico llamado The Washington Post,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0001033__es-es__original,el periódico llamado The Washington Post,The Washington Post,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0001037__es-es__flipped,un título de caballero,un honor que confiere el título de caballero,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0001037__es-es__original,un honor que confiere el título de caballero,un título de caballero,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0001069__es-es__flipped,para conceder asilo,para asilo,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0001069__es-es__original,para asilo,para conceder asilo,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0001080__es-es__flipped,armas químicas,armas que utilizan sustancias químicas tóxicas,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0001080__es-es__original,armas que utilizan sustancias químicas tóxicas,armas químicas,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0001095__es-es__flipped,Una vaca marrón y blanca,un bovino de color marrón y blanco,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0001095__es-es__original,un bovino de color marrón y blanco,Una vaca marrón y blanca,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0001103__es-es__flipped,Un gato pelirrojo y blanco,Un gato naranja y blanco,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0001103__es-es__original,Un gato naranja y blanco,Un gato pelirrojo y blanco,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0001129__es-es__flipped,Un niño,un niño varón,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0001129__es-es__original,un niño varón,Un niño,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0001136__es-es__flipped,en la calle,por una calle de la ciudad,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0001136__es-es__original,por una calle de la ciudad,en la calle,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0001156__es-es__flipped,sobre la hierba verde,en un césped,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0001156__es-es__original,en un césped,sobre la hierba verde,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0001175__es-es__flipped,Montón,un montón,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0001175__es-es__original,un montón,Montón,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0001210__es-es__flipped,Un avión camuflado,Avión de camuflaje,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0001210__es-es__original,Avión de camuflaje,Un avión camuflado,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0001221__es-es__flipped,una foto en blanco y negro,una fotografía monocromática,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0001221__es-es__original,una fotografía monocromática,una foto en blanco y negro,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0001239__es-es__flipped,encaramado,reposando en lugares elevados,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0001239__es-es__original,reposando en lugares elevados,encaramado,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0001243__es-es__flipped,de un campo cubierto de hierba,en un campo de hierba verde,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0001243__es-es__original,en un campo de hierba verde,de un campo cubierto de hierba,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0001279__es-es__flipped,Una pareja,Dos personas,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0001279__es-es__original,Dos personas,Una pareja,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0001291__es-es__flipped,de la señal de stop,de la señal de tráfico que obliga a detenerse,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0001291__es-es__original,de la señal de tráfico que obliga a detenerse,de la señal de stop,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0001323__es-es__flipped,gana las elecciones australianas,logra la primera victoria electoral en Australia,BACKWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0001323__es-es__original,logra la primera victoria electoral en Australia,gana las elecciones australianas,FORWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0001392__es-es__flipped,en la muerte de Bhutto,en el asesinato de Bhutto en 2007,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0001392__es-es__original,en el asesinato de Bhutto en 2007,en la muerte de Bhutto,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0001398__es-es__flipped,miliciano palestino,2 milicianos palestinos,BACKWARD_ENTAILMENT,FORWARD_ENTAILMENT
+dico_phrasis_0001398__es-es__original,2 milicianos palestinos,miliciano palestino,FORWARD_ENTAILMENT,BACKWARD_ENTAILMENT
+dico_phrasis_0001404__es-es__flipped,13 reclutas del ejército iraquí,23 reclutas del ejército iraquí,BACKWARD_ENTAILMENT,FORWARD_ENTAILMENT
+dico_phrasis_0001423__es-es__flipped,Nigeria,policía nigeriana,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0001423__es-es__original,policía nigeriana,Nigeria,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0001506__es-es__flipped,dos perros,dos cachorros,BACKWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0001506__es-es__original,dos cachorros,dos perros,FORWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0001551__es-es__flipped,Mujeres saudíes,Saudíes,BACKWARD_ENTAILMENT,FORWARD_ENTAILMENT
+dico_phrasis_0001551__es-es__original,Saudíes,Mujeres saudíes,FORWARD_ENTAILMENT,BACKWARD_ENTAILMENT
+dico_phrasis_0001567__es-es__flipped,mientras el saldo de víctimas del edificio en Bangladés,tras el derrumbe mortal de un edificio en Bangladés,BACKWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0001567__es-es__original,tras el derrumbe mortal de un edificio en Bangladés,mientras el saldo de víctimas del edificio en Bangladés,FORWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0001583__es-es__flipped,sus armas químicas,sobre armas químicas,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0001583__es-es__original,sobre armas químicas,sus armas químicas,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0001590__es-es__flipped,para otro mandato,para un séptimo mandato,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0001590__es-es__original,para un séptimo mandato,para otro mandato,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0001659__es-es__flipped,conexión petrolera de 25.000 millones de dólares,conexión petrolera de 30.000 millones de dólares,BACKWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0001659__es-es__original,conexión petrolera de 30.000 millones de dólares,conexión petrolera de 25.000 millones de dólares,FORWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0001675__es-es__flipped,Rafa Nadal,"Nadal, enfermo",BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0001675__es-es__original,"Nadal, enfermo",Rafa Nadal,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0001682__es-es__flipped,Bomba al borde de la carretera,Bombas al borde de la carretera,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0001682__es-es__original,Bombas al borde de la carretera,Bomba al borde de la carretera,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0001702__es-es__flipped,en la elección de Alemania,en las elecciones de Alemania,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0001702__es-es__original,en las elecciones de Alemania,en la elección de Alemania,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0001817__es-es__flipped,en el agua,río abajo,BACKWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0001817__es-es__original,río abajo,en el agua,FORWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0001856__es-es__flipped,sobre el suelo,sobre el césped,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0001856__es-es__original,sobre el césped,sobre el suelo,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0001926__es-es__flipped,juego,un videojuego,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0001926__es-es__original,un videojuego,juego,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0001940__es-es__flipped,comer,comiendo una comida,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0001940__es-es__original,comiendo una comida,comer,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0001949__es-es__original,unidad de la oposición siria,oposición siria dividida,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0001952__es-es__original,fuera del agua,a través del agua,NEGATIVE_OTHER,BACKWARD_ENTAILMENT
+dico_phrasis_0001962__es-es__original,a Farrow,contra Farrow,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0001979__es-es__original,sobre abusos en Siria,sobre armas químicas sirias,NEGATIVE_OTHER,BACKWARD_ENTAILMENT
+dico_phrasis_0002003__es-es__original,búsqueda tras el derrumbe en Bangladés,muertes por el derrumbe en Bangladés,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002069__es-es__original,Una familia,Una niña pequeña desnuda,NEGATIVE_OTHER,BACKWARD_ENTAILMENT
+dico_phrasis_0002071__es-es__original,sobre una varita naranja,desde un aro de burbujas naranja,NEGATIVE_OTHER,BACKWARD_ENTAILMENT
+dico_phrasis_0002104__es-es__original,Un perro rubio,Una niña pequeña y rubia,NEGATIVE_OTHER,BACKWARD_ENTAILMENT
+dico_phrasis_0002147__es-es__original,sobre las armas químicas sirias,por las denuncias sobre armas químicas en Siria,NEGATIVE_OTHER,BACKWARD_ENTAILMENT
+dico_phrasis_0002152__es-es__original,afganos,gobernador de distrito afgano,NEGATIVE_OTHER,BACKWARD_ENTAILMENT
+dico_phrasis_0002181__es-es__original,cambios «políticos»,recortes propuestos,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002188__es-es__original,a los Cardinals,Vaticano,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002220__es-es__original,para la ciudad de Malí,ejército de Malí,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002242__es-es__original,Abre,comienza a operar,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002251__es-es__original,Guía Supremo de los Hermanos Musulmanes,grupo de los Hermanos Musulmanes,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002266__es-es__original,elecciones presidenciales,presidente interino de,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002314__es-es__original,con un comedor,con sofás grandes y una mesa de comedor,NEGATIVE_OTHER,BACKWARD_ENTAILMENT
+dico_phrasis_0002383__es-es__original,con la victoria de Mónaco,a pesar de la victoria de Mónaco,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002406__es-es__original,"en Canadá, explosión de un tren petrolero","en Canadá, accidente de tren",NEGATIVE_OTHER,FORWARD_ENTAILMENT
+dico_phrasis_0002436__es-es__original,sobre un menor,sobre una hija,NEGATIVE_OTHER,BACKWARD_ENTAILMENT
+dico_phrasis_0002463__es-es__original,su integración,unirse,NEGATIVE_OTHER,FORWARD_ENTAILMENT
+dico_phrasis_0002487__es-es__original,Accidente de autocar en el sur de Italia,accidente de autocar en Italia,NEGATIVE_OTHER,FORWARD_ENTAILMENT
+dico_phrasis_0002492__es-es__original,Supertifón,El tifón más potente,NEGATIVE_OTHER,BACKWARD_ENTAILMENT
+dico_phrasis_0002493__es-es__original,Rusia se retiró,de la retirada rusa,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002527__es-es__original,rabino y hacedor de reyes israelí,hacedor de reyes de la política israelí,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002548__es-es__original,mientras su perro,mientras un perro negro,NEGATIVE_OTHER,FORWARD_ENTAILMENT
+dico_phrasis_0002560__es-es__original,Dos niños de corta edad,Dos niños pequeños,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002567__es-es__original,afeitando,está tallando,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002584__es-es__original,están jugando,corren,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002616__es-es__original,encima de otro,a otro,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002676__es-es__original,Un niño pequeño,Una niña pequeña,NEGATIVE_OTHER,FORWARD_ENTAILMENT
+dico_phrasis_0002708__es-es__original,"sismo de magnitud 6,8","sismo de magnitud 6,3",NEGATIVE_OTHER,FORWARD_ENTAILMENT
+dico_phrasis_0002715__es-es__original,después del terremoto de China,en el terremoto de China,NEGATIVE_OTHER,FORWARD_ENTAILMENT
+dico_phrasis_0002738__es-es__original,declarado culpable,recibir una pena de cárcel,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002772__es-es__original,frente al USD el jueves,frente al USD el martes,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002790__es-es__original,en Cisjordania,por toda Cisjordania,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002792__es-es__original,2 sindicatos turcos,Sindicatos,NEGATIVE_OTHER,FORWARD_ENTAILMENT
+dico_phrasis_0002806__es-es__original,ataque estadounidense con dron,ataque pakistaní con dron,NEGATIVE_OTHER,FORWARD_ENTAILMENT
+dico_phrasis_0002842__es-es__original,para el ciclón masivo,para el ciclón Phailin,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002844__es-es__original,el noroeste de China,en China,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002898__es-es__original,puede estar atrapado,atrapado,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002900__es-es__original,senador australiano,legislador australiano,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002925__es-es__original,con un acuerdo para compartir la red,"compartición de red, acuerdo sobre el espectro",NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002927__es-es__original,Nuevo World Trade Center,One World Trade Center,NEGATIVE_OTHER,FORWARD_ENTAILMENT
+dico_phrasis_0002933__es-es__original,legislador de Nigeria,diputado nigeriano,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002937__es-es__original,56 cráneos robados,después de 56 cráneos humanos,NEGATIVE_OTHER,BACKWARD_ENTAILMENT
+dico_phrasis_0002943__es-es__original,en las primeras conversaciones,primeras conversaciones nucleares,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002959__es-es__original,en Tiananmén,en la plaza de Tiananmén,NEGATIVE_OTHER,BACKWARD_ENTAILMENT
+dico_phrasis_0003000__es-es__original,Un gato de rayas,Gato doméstico,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0003007__es-es__original,Dos gatos,Un gato blanco,NEGATIVE_OTHER,BACKWARD_ENTAILMENT
+dico_phrasis_0003044__es-es__original,estar de pie,están posando,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0003051__es-es__original,en una zona cercada,en un patio con portón,NEGATIVE_OTHER,BACKWARD_ENTAILMENT
+dico_phrasis_0003057__es-es__original,sobre las vías,vías abajo,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0003096__es-es__original,Una vista de cerca,Una vista lateral,NEGATIVE_OTHER,BACKWARD_ENTAILMENT
+dico_phrasis_0003112__es-es__original,de un comedero para pájaros,sobre un comedero para pájaros,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0003136__es-es__original,cerca de un edificio modelo,bebé de un edificio ornamentado,NEGATIVE_OTHER,BACKWARD_ENTAILMENT
+dico_phrasis_0003200__es-es__original,dentro de un sombrero de copa,con un sombrero de copa,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0003204__es-es__original,con jardines delante de ellos,junto a un jardín formal,NEGATIVE_OTHER,FORWARD_ENTAILMENT
+dico_phrasis_0003241__es-es__original,uno,como uno,NEGATIVE_OTHER,BACKWARD_ENTAILMENT
+dico_phrasis_0003243__es-es__original,Loro,Un ave blanca,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0003245__es-es__original,hacia el interior de la cámara,hacia la cámara,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0003250__es-es__original,Una mesa de comedor,Una mesa de madera,NEGATIVE_OTHER,FORWARD_ENTAILMENT
+dico_phrasis_0003251__es-es__original,"con velas, vino y una tetera","con velas, vino y un cuenco de plástico morado",NEGATIVE_OTHER,BACKWARD_ENTAILMENT
+dico_phrasis_0003290__es-es__original,Una bicicleta blanca,Una bicicleta de estilo antiguo,NEGATIVE_OTHER,BACKWARD_ENTAILMENT
+dico_phrasis_0003307__es-es__original,de una locomotora plateada,de una locomotora negra,NEGATIVE_OTHER,FORWARD_ENTAILMENT
+dico_phrasis_0003320__es-es__original,de un árbol,en un árbol,NEGATIVE_OTHER,EQUIVALENCE

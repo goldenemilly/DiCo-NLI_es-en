@@ -1,0 +1,243 @@
+instance_id,text1,text2,label,pred
+dico_phrasis_0000004__en-en__flipped,anti-protest laws,anti-protest law,FORWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0000004__en-en__original,anti-protest law,anti-protest laws,BACKWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0000018__en-en__flipped,of all Rage rallies,march of anger,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000018__en-en__original,march of anger,of all Rage rallies,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000034__en-en__flipped,"Venezuela Government , Opposition Head",Venezuelan opposition leader,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000034__en-en__original,Venezuelan opposition leader,"Venezuela Government , Opposition Head",BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000059__en-en__flipped,for costa concordia shipwreck disaster,over Costa Concordia disaster,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000059__en-en__original,over Costa Concordia disaster,for costa concordia shipwreck disaster,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000070__en-en__flipped,for huge democracy rally,for democracy march,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000070__en-en__original,for democracy march,for huge democracy rally,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000087__en-en__flipped,as national security adviser,as his security adviser,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000087__en-en__original,as his security adviser,as national security adviser,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000141__en-en__flipped,in front of a pool,at a pool,FORWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0000141__en-en__original,at a pool,in front of a pool,BACKWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0000190__en-en__flipped,The brownish and white dogs,The tan and white dog,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000190__en-en__original,The tan and white dog,The brownish and white dogs,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000198__en-en__flipped,a chocolate bar,a candy bar,FORWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0000198__en-en__original,a candy bar,a chocolate bar,BACKWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0000223__en-en__flipped,of a brown bull,while a bull,FORWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0000223__en-en__original,while a bull,of a brown bull,BACKWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0000249__en-en__flipped,its first memorial,remembered,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000249__en-en__original,remembered,its first memorial,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000277__en-en__flipped,stroke,health problem,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000277__en-en__original,health problem,stroke,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000283__en-en__flipped,Muslim Brotherhood supporters,Muslim Brotherhood supporter,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000283__en-en__original,Muslim Brotherhood supporter,Muslim Brotherhood supporters,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000328__en-en__flipped,in NW Pakistan,in Pak,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000328__en-en__original,in Pak,in NW Pakistan,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000345__en-en__flipped,after Zimmerman,George Zimmerman,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000345__en-en__original,George Zimmerman,after Zimmerman,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000370__en-en__flipped,on Syria military action,over Syria action,FORWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0000370__en-en__original,over Syria action,on Syria military action,BACKWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0000375__en-en__flipped,to deliver statement,to speak,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000375__en-en__original,to speak,to deliver statement,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000405__en-en__flipped,at Morsi rallies,at Morsi rally,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000405__en-en__original,at Morsi rally,at Morsi rallies,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000432__en-en__flipped,with a black top and a necklace,with a big necklace,FORWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0000432__en-en__original,with a big necklace,with a black top and a necklace,BACKWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0000447__en-en__flipped,four people,Two people,FORWARD_ENTAILMENT,BACKWARD_ENTAILMENT
+dico_phrasis_0000447__en-en__original,Two people,four people,BACKWARD_ENTAILMENT,FORWARD_ENTAILMENT
+dico_phrasis_0000452__en-en__flipped,A small orange and white dog,A brownish and white dog,FORWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0000452__en-en__original,A brownish and white dog,A small orange and white dog,BACKWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0000487__en-en__flipped,on branches,on the branch,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000487__en-en__original,on the branch,on branches,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000497__en-en__flipped,of some runway,from the airport,FORWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0000497__en-en__original,from the airport,of some runway,BACKWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0000499__en-en__flipped,"inside a cow-schemed , fur-covered dome",inside and black and white furry enclosure,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000499__en-en__original,inside and black and white furry enclosure,"inside a cow-schemed , fur-covered dome",BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000514__en-en__flipped,from a bird feeder,from the feeder,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000514__en-en__original,from the feeder,from a bird feeder,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000561__en-en__flipped,A white dog,A white animal,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000561__en-en__original,A white animal,A white dog,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000614__en-en__flipped,with a puppy,with dog,FORWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0000614__en-en__original,with dog,with a puppy,BACKWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0000616__en-en__flipped,The wall-mounted flat-screen TV,of a television screen,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000616__en-en__original,of a television screen,The wall-mounted flat-screen TV,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000632__en-en__flipped,with its landing gears,with its landing gear,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000632__en-en__original,with its landing gear,with its landing gears,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000641__en-en__flipped,In Bhutto Death,over Bhutto murder,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0000641__en-en__original,over Bhutto murder,In Bhutto Death,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0000712__en-en__flipped,Microsoft's productivity-software suite,Microsoft Office,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0000712__en-en__original,Microsoft Office,Microsoft's productivity-software suite,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0000721__en-en__flipped,Rabbi Ovadia Yosef,Ovadia Yosef,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0000721__en-en__original,Ovadia Yosef,Rabbi Ovadia Yosef,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0000729__en-en__flipped,A woman,An adult female,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0000729__en-en__original,An adult female,A woman,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0000743__en-en__flipped,is underwater,submerged in water,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0000743__en-en__original,submerged in water,is underwater,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0000788__en-en__flipped,upside-down,inverted,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0000788__en-en__original,inverted,upside-down,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0000801__en-en__flipped,towards the shore,in the direction of the shoreline,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0000801__en-en__original,in the direction of the shoreline,towards the shore,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0000808__en-en__flipped,A beagle,the dog of the beagle breed,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0000808__en-en__original,the dog of the beagle breed,A beagle,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0000811__en-en__flipped,on a beach,at a shoreline,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0000811__en-en__original,at a shoreline,on a beach,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0000817__en-en__flipped,on rocks next to water,on a rocky seashore,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0000817__en-en__original,on a rocky seashore,on rocks next to water,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0000846__en-en__flipped,before catching,about to catch,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0000846__en-en__original,about to catch,before catching,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0000859__en-en__flipped,aged 91,at 91,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0000859__en-en__original,at 91,aged 91,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0000876__en-en__flipped,Two French journalists,2 French Journalists,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0000876__en-en__original,2 French Journalists,Two French journalists,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0000896__en-en__flipped,US,the U.S.,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0000896__en-en__original,the U.S.,US,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0000931__en-en__flipped,near Iranian embassy,in the vicinity of Iran's embassy,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0000931__en-en__original,in the vicinity of Iran's embassy,near Iranian embassy,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0000939__en-en__flipped,by judge,issued by a judge,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0000939__en-en__original,issued by a judge,by judge,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0000942__en-en__flipped,East Coast,the United States' eastern seaboard,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0000942__en-en__original,the United States' eastern seaboard,East Coast,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0000953__en-en__flipped,same-sex marriage,gay marriage,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0000953__en-en__original,gay marriage,same-sex marriage,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0000966__en-en__flipped,north . Europe,northern Europe,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0000966__en-en__original,northern Europe,north . Europe,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0000982__en-en__flipped,in Belgian bus crash,in Belgian coach crash,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0000982__en-en__original,in Belgian coach crash,in Belgian bus crash,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0000994__en-en__flipped,May Housing,Housing in May,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0000994__en-en__original,Housing in May,May Housing,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0001005__en-en__flipped,a man from California,Calif man,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0001005__en-en__original,Calif man,a man from California,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0001026__en-en__flipped,200 million USD,$ 200 million,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0001026__en-en__original,$ 200 million,200 million USD,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0001033__en-en__flipped,Washington Post,the newspaper called The Washington Post,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0001033__en-en__original,the newspaper called The Washington Post,Washington Post,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0001037__en-en__flipped,a knighthood,an honor conferring the title of knight,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0001037__en-en__original,an honor conferring the title of knight,a knighthood,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0001069__en-en__flipped,for granting asylum,for asylum,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0001069__en-en__original,for asylum,for granting asylum,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0001080__en-en__flipped,'s chemical weapons,weapons that use toxic chemicals,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0001080__en-en__original,weapons that use toxic chemicals,'s chemical weapons,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0001103__en-en__flipped,A ginger and white cat,A orange and white cat,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0001103__en-en__original,A orange and white cat,A ginger and white cat,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0001136__en-en__flipped,on the street,along a city path,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0001136__en-en__original,along a city path,on the street,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0001156__en-en__flipped,on green grass,on a lawn,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0001156__en-en__original,on a lawn,on green grass,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0001174__en-en__flipped,of wooden debris,of used wooden building materials,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0001174__en-en__original,of used wooden building materials,of wooden debris,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0001210__en-en__flipped,A camouflaged plane,Camouflage airplane,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0001210__en-en__original,Camouflage airplane,A camouflaged plane,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0001214__en-en__flipped,clings,holding on,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0001214__en-en__original,holding on,clings,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0001221__en-en__flipped,a black and white photo,a monochrome photograph,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0001221__en-en__original,a monochrome photograph,a black and white photo,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0001224__en-en__flipped,onto the back,on the back,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0001224__en-en__original,on the back,onto the back,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0001279__en-en__flipped,Couple,Two people,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0001279__en-en__original,Two people,Couple,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0001286__en-en__flipped,looks up,looking up,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0001286__en-en__original,looking up,looks up,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0001291__en-en__flipped,of the stop sign,of the traffic sign that requires stopping,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0001291__en-en__original,of the traffic sign that requires stopping,of the stop sign,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0001306__en-en__flipped,with two remote controls,accompanied by both of its remote-control units,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0001306__en-en__original,accompanied by both of its remote-control units,with two remote controls,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0001323__en-en__flipped,wins Australian election,to Australia first election victory,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0001323__en-en__original,to Australia first election victory,wins Australian election,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0001386__en-en__flipped,Palestinian,7 Palestinians,BACKWARD_ENTAILMENT,FORWARD_ENTAILMENT
+dico_phrasis_0001386__en-en__original,7 Palestinians,Palestinian,FORWARD_ENTAILMENT,BACKWARD_ENTAILMENT
+dico_phrasis_0001392__en-en__flipped,in Bhutto death,in 2007 Bhutto assassination,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0001392__en-en__original,in 2007 Bhutto assassination,in Bhutto death,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0001398__en-en__flipped,Palestinian militant,2 Palestinian Militants,BACKWARD_ENTAILMENT,FORWARD_ENTAILMENT
+dico_phrasis_0001398__en-en__original,2 Palestinian Militants,Palestinian militant,FORWARD_ENTAILMENT,BACKWARD_ENTAILMENT
+dico_phrasis_0001404__en-en__flipped,13 Iraqi army recruits,23 Iraqi army recruits,BACKWARD_ENTAILMENT,FORWARD_ENTAILMENT
+dico_phrasis_0001423__en-en__flipped,Nigeria,Nigerian police,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0001423__en-en__original,Nigerian police,Nigeria,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0001456__en-en__flipped,is playing,is skijoring,BACKWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0001456__en-en__original,is skijoring,is playing,FORWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0001506__en-en__flipped,Two dogs,two puppies,BACKWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0001506__en-en__original,two puppies,Two dogs,FORWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0001527__en-en__flipped,Two girls,Girls,BACKWARD_ENTAILMENT,FORWARD_ENTAILMENT
+dico_phrasis_0001527__en-en__original,Girls,Two girls,FORWARD_ENTAILMENT,BACKWARD_ENTAILMENT
+dico_phrasis_0001551__en-en__flipped,Saudi Women,Saudis,BACKWARD_ENTAILMENT,FORWARD_ENTAILMENT
+dico_phrasis_0001551__en-en__original,Saudis,Saudi Women,FORWARD_ENTAILMENT,BACKWARD_ENTAILMENT
+dico_phrasis_0001562__en-en__flipped,from Japan tunnel,in collapsed Japan tunnel,BACKWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0001562__en-en__original,in collapsed Japan tunnel,from Japan tunnel,FORWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0001590__en-en__flipped,for another term,for seventh term,BACKWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0001590__en-en__original,for seventh term,for another term,FORWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0001629__en-en__flipped,on rebel-held town,into strategic rebelheld town,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0001629__en-en__original,into strategic rebelheld town,on rebel-held town,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0001665__en-en__flipped,Two Palestinians,Palestinians,BACKWARD_ENTAILMENT,FORWARD_ENTAILMENT
+dico_phrasis_0001665__en-en__original,Palestinians,Two Palestinians,FORWARD_ENTAILMENT,BACKWARD_ENTAILMENT
+dico_phrasis_0001669__en-en__flipped,12 militants,35 militants,BACKWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0001669__en-en__original,35 militants,12 militants,FORWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0001675__en-en__flipped,Rafa Nadal,ailing Nadal,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0001675__en-en__original,ailing Nadal,Rafa Nadal,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0001702__en-en__flipped,in Germany Election,in Germany Elections,BACKWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0001702__en-en__original,in Germany Elections,in Germany Election,FORWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0001817__en-en__flipped,in water,down a river,BACKWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0001817__en-en__original,down a river,in water,FORWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0001856__en-en__flipped,on the ground,on the grass,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0001856__en-en__original,on the grass,on the ground,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0001940__en-en__flipped,eat,having a meal,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0001940__en-en__original,having a meal,eat,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0001949__en-en__original,Syria opposition unity,Syria divided opposition,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0001952__en-en__original,out of the water,through the water,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0001979__en-en__original,on Syria abuse,on Syrian chemical arms,NEGATIVE_OTHER,BACKWARD_ENTAILMENT
+dico_phrasis_0002003__en-en__original,Bangladesh collapse search,Bangladesh collapse deaths,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002052__en-en__original,down a snowy hill,sledding,NEGATIVE_OTHER,FORWARD_ENTAILMENT
+dico_phrasis_0002069__en-en__original,A family,A naked little girl,NEGATIVE_OTHER,BACKWARD_ENTAILMENT
+dico_phrasis_0002104__en-en__original,A blonde dog,A little blonde girl,NEGATIVE_OTHER,BACKWARD_ENTAILMENT
+dico_phrasis_0002152__en-en__original,Afghans,Afghan District Governor,NEGATIVE_OTHER,BACKWARD_ENTAILMENT
+dico_phrasis_0002181__en-en__original,`` political '' changes,proposed cuts,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002188__en-en__original,to Cardinals,Vatican,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002220__en-en__original,for Mali Town,Mali army,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002242__en-en__original,Opens,begins operation,NEGATIVE_OTHER,BACKWARD_ENTAILMENT
+dico_phrasis_0002251__en-en__original,Muslim Brotherhood Supreme Guide,Muslim Brotherhood group,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002266__en-en__original,presidential elections,'s interim president,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002300__en-en__original,on a runway,close to the ground,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002314__en-en__original,with a dining room,with large sofas and a dining table,NEGATIVE_OTHER,BACKWARD_ENTAILMENT
+dico_phrasis_0002383__en-en__original,with Monaco win,despite Monaco win,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002406__en-en__original,in Canada Oil Train Explosion,in Canada train crash,NEGATIVE_OTHER,FORWARD_ENTAILMENT
+dico_phrasis_0002436__en-en__original,over child,over daughter,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002463__en-en__original,'s integration,to join,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002487__en-en__original,Southern Italy Coach Crash,in Italy coach crash,NEGATIVE_OTHER,FORWARD_ENTAILMENT
+dico_phrasis_0002492__en-en__original,Super typhoon,Most powerful typhoon,NEGATIVE_OTHER,BACKWARD_ENTAILMENT
+dico_phrasis_0002493__en-en__original,Russia Pulled Back,of Russian Withdrawal,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002527__en-en__original,rabbi and Israeli kingmaker,kingmaker of Israeli politics,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002567__en-en__original,shaving,is carving,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002584__en-en__original,are playing,run,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002597__en-en__original,on a red play structure,on a red jungle gym,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002599__en-en__original,in the waves,on a medium wave,NEGATIVE_OTHER,BACKWARD_ENTAILMENT
+dico_phrasis_0002613__en-en__original,on the shore,on beside the beach,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002616__en-en__original,onto another,to another,NEGATIVE_OTHER,FORWARD_ENTAILMENT
+dico_phrasis_0002623__en-en__original,as another dog,while another dog,NEGATIVE_OTHER,BACKWARD_ENTAILMENT
+dico_phrasis_0002671__en-en__original,performs,to do,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002676__en-en__original,A young boy,A young girl,NEGATIVE_OTHER,FORWARD_ENTAILMENT
+dico_phrasis_0002708__en-en__original,6.8 quake,Magnitude 6.3 quake,NEGATIVE_OTHER,BACKWARD_ENTAILMENT
+dico_phrasis_0002711__en-en__original,catches fire,after fire,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002715__en-en__original,after China earthquake,in China quake,NEGATIVE_OTHER,FORWARD_ENTAILMENT
+dico_phrasis_0002738__en-en__original,convicted,get jail time,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002772__en-en__original,against USD Thursday,against USD Tuesday,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002790__en-en__original,in West Bank,across West Bank,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002792__en-en__original,2 Turkish unions,Unions,NEGATIVE_OTHER,FORWARD_ENTAILMENT
+dico_phrasis_0002842__en-en__original,for Massive Cyclone,for cyclone Phailin,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002898__en-en__original,may be trapped,trapped,NEGATIVE_OTHER,FORWARD_ENTAILMENT
+dico_phrasis_0002900__en-en__original,Australian senator,Australian lawmaker,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002925__en-en__original,with network-sharing deal,"network-sharing , spectrum deal",NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002927__en-en__original,New World Trade Center,One World Trade Center,NEGATIVE_OTHER,FORWARD_ENTAILMENT
+dico_phrasis_0002933__en-en__original,Nigeria lawmaker,Nigerian MP,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002937__en-en__original,56 stolen skulls,after 56 human skulls,NEGATIVE_OTHER,BACKWARD_ENTAILMENT
+dico_phrasis_0002938__en-en__original,in home museum,at his home,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002952__en-en__original,Al Qaeda Hostages,for hostages,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002959__en-en__original,at Tian ` anmen,At Tiananmen Square,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002986__en-en__original,as Mandela,for Mandela,NEGATIVE_OTHER,BACKWARD_ENTAILMENT
+dico_phrasis_0003000__en-en__original,A striped cat,Domestic cat,NEGATIVE_OTHER,BACKWARD_ENTAILMENT
+dico_phrasis_0003007__en-en__original,Two cats,A white cat,NEGATIVE_OTHER,BACKWARD_ENTAILMENT
+dico_phrasis_0003044__en-en__original,stand,are posing,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0003051__en-en__original,in a fenced area,in a gated yard,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0003096__en-en__original,A close-up view,A side view,NEGATIVE_OTHER,FORWARD_ENTAILMENT
+dico_phrasis_0003136__en-en__original,near a model building,infant of an ornate building,NEGATIVE_OTHER,BACKWARD_ENTAILMENT
+dico_phrasis_0003193__en-en__original,the tracks,on a track,NEGATIVE_OTHER,BACKWARD_ENTAILMENT
+dico_phrasis_0003200__en-en__original,in a top hat,with a top hat,NEGATIVE_OTHER,FORWARD_ENTAILMENT
+dico_phrasis_0003204__en-en__original,with gardens in front of them,beside a formal garden,NEGATIVE_OTHER,FORWARD_ENTAILMENT
+dico_phrasis_0003241__en-en__original,one,as one,NEGATIVE_OTHER,BACKWARD_ENTAILMENT
+dico_phrasis_0003243__en-en__original,Parrot,A white bird,NEGATIVE_OTHER,FORWARD_ENTAILMENT
+dico_phrasis_0003250__en-en__original,A dining table,A wooden table,NEGATIVE_OTHER,FORWARD_ENTAILMENT
+dico_phrasis_0003251__en-en__original,"with candles , wine , and a teapot","with candles , wine , and a purple plastic bowl",NEGATIVE_OTHER,BACKWARD_ENTAILMENT
+dico_phrasis_0003281__en-en__original,in a shop,in a cafe,NEGATIVE_OTHER,BACKWARD_ENTAILMENT
+dico_phrasis_0003283__en-en__original,A close-up view,Close up,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0003290__en-en__original,A white bicycle,Old style bicycle,NEGATIVE_OTHER,BACKWARD_ENTAILMENT

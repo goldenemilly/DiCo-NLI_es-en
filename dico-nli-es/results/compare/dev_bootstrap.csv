@@ -1,0 +1,19 @@
+A,B,métrica,A - B,IC95% inf.,IC95% sup.,excluye 0
+E2 (E1 + sim.),Baseline + sim.,Weighted F1,0.0957,0.0529,0.1395,sí
+E2 (E1 + sim.),Baseline + sim.,SoftCons,-0.0087,-0.0421,0.0244,no
+E2 (E1 + sim.),Baseline + sim.,HardCons,0.0751,0.0282,0.1221,sí
+E1,Baseline,Weighted F1,0.1015,0.0593,0.1439,sí
+E1,Baseline,SoftCons,-0.0267,-0.0739,0.0205,no
+E1,Baseline,HardCons,0.07,0.0201,0.1213,sí
+E3,E1,Weighted F1,0.0038,-0.0073,0.0144,no
+E3,E1,SoftCons,0.0137,-0.0038,0.0322,no
+E3,E1,HardCons,0.0123,-0.0036,0.0287,no
+E4 (E3 + sim.),E2 (E1 + sim.),Weighted F1,-0.0002,-0.0141,0.0133,no
+E4 (E3 + sim.),E2 (E1 + sim.),SoftCons,-0.0036,-0.0149,0.0072,no
+E4 (E3 + sim.),E2 (E1 + sim.),HardCons,-0.0014,-0.0175,0.0142,no
+E2 (E1 + sim.),E1,Weighted F1,0.0053,-0.0018,0.0129,no
+E2 (E1 + sim.),E1,SoftCons,0.0903,0.0687,0.1133,sí
+E2 (E1 + sim.),E1,HardCons,0.0556,0.0396,0.0732,sí
+Baseline + sim.,Baseline,Weighted F1,0.0111,-0.0008,0.0242,no
+Baseline + sim.,Baseline,SoftCons,0.0722,0.0435,0.1053,sí
+Baseline + sim.,Baseline,HardCons,0.0505,0.0265,0.0785,sí

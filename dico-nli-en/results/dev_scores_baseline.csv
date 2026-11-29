@@ -1,0 +1,7 @@
+,elegido,Weighted F1,SoftCons,HardCons,Macro F1,Accuracy
+mayoría (FORWARD),,0.129,0.0,0.0,0.112,0.288
+aleatorio (prior),,0.276,0.22,0.072,0.261,0.277
+LR rasgos,,0.634,0.863,0.668,0.607,0.638
+LR rasgos + simetrización,✔,0.63,0.906,0.682,0.603,0.633
+HGB numéricos,,0.623,0.83,0.646,0.593,0.627
+HGB numéricos + simetrización,,0.623,0.895,0.679,0.593,0.629

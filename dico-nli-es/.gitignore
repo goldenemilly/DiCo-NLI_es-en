@@ -1,0 +1,33 @@
+# datos: revisar la licencia antes de subirlos
+data/*.csv
+# embeddings pesados (se regeneran con el notebook)
+results/frozen/*.npz
+# basura de Python y Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.venv/
+# pesos de modelos
+*.pt
+*.safetensors
+
+
+
+# Jupyter / Anaconda
+.virtual_documents/
+Untitled*.ipynb
+# Spyder y editores
+.spyproject/
+.vscode/
+.idea/
+# entornos creados dentro del proyecto (conda create -p ./env)
+env/
+envs/
+.conda/
+# sistema operativo
+Thumbs.db
+Desktop.ini
+.DS_Store
+# paquetes
+*.egg-info/
+anaconda_projects/

@@ -1,0 +1,133 @@
+instance_id,text1,text2,label,pred
+dico_phrasis_0000098__en-en__flipped,through the grass,on grass,FORWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0000098__en-en__original,on grass,through the grass,BACKWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0000181__en-en__flipped,down a dirt path,on a dirt area,FORWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0000181__en-en__original,on a dirt area,down a dirt path,BACKWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0000184__en-en__flipped,is kayaking,sails to,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000184__en-en__original,sails to,is kayaking,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000207__en-en__flipped,The toddler,The child,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000207__en-en__original,The child,The toddler,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000276__en-en__flipped,Contraceptive pill,Birth Control,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000276__en-en__original,Birth Control,Contraceptive pill,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000296__en-en__flipped,"Virginia 's ex-Gov . Bob McDonnell , wife",Ex-Virginia governor Bob McDonnell,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000296__en-en__original,Ex-Virginia governor Bob McDonnell,"Virginia 's ex-Gov . Bob McDonnell , wife",BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000411__en-en__flipped,"mourn , celebrate",mourns,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000411__en-en__original,mourns,"mourn , celebrate",BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000462__en-en__flipped,Brown and white ducks,A brown duck and white duck,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000462__en-en__original,A brown duck and white duck,Brown and white ducks,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0000525__en-en__flipped,on the ocean,on the water,FORWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0000525__en-en__original,on the water,on the ocean,BACKWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0000589__en-en__flipped,A man,Someone,FORWARD_ENTAILMENT,BACKWARD_ENTAILMENT
+dico_phrasis_0000589__en-en__original,Someone,A man,BACKWARD_ENTAILMENT,FORWARD_ENTAILMENT
+dico_phrasis_0000646__en-en__flipped,S. Korean president,South Korean President,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0000646__en-en__original,South Korean President,S. Korean president,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0000684__en-en__flipped,to Adolf Hitler,to Hitler,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0000684__en-en__original,to Hitler,to Adolf Hitler,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0000713__en-en__flipped,' Glee ' star Cory Monteith,"Cory Monteith, an actor from Glee",EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0000713__en-en__original,"Cory Monteith, an actor from Glee",' Glee ' star Cory Monteith,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0000744__en-en__flipped,The scuba diver,a person equipped for scuba diving,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0000744__en-en__original,a person equipped for scuba diving,The scuba diver,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0000758__en-en__flipped,through a snowy wooded area,through a snowy forest,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0000758__en-en__original,through a snowy forest,through a snowy wooded area,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0000765__en-en__flipped,in the water,immersed in water,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0000765__en-en__original,immersed in water,in the water,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0000792__en-en__flipped,using her trampoline,on her trampoline,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0000792__en-en__original,on her trampoline,using her trampoline,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0000835__en-en__flipped,in a public place,in public,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0000835__en-en__original,in public,in a public place,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0000843__en-en__flipped,A bunch,A crowd,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0000843__en-en__original,A crowd,A bunch,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0000856__en-en__flipped,like the Union Jack,resembling the British national flag,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0000856__en-en__original,resembling the British national flag,like the Union Jack,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0000885__en-en__flipped,by police,carried out by law-enforcement officers,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0000885__en-en__original,carried out by law-enforcement officers,by police,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0000945__en-en__flipped,Five Palestinians,5 Palestinians,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0000945__en-en__original,5 Palestinians,Five Palestinians,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0001012__en-en__flipped,US-Russian deal,US-Russia Deal,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0001012__en-en__original,US-Russia Deal,US-Russian deal,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0001042__en-en__flipped,fatality count from the collapse of a building in Bangladesh,Bangladesh building collapse death toll,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0001042__en-en__original,Bangladesh building collapse death toll,fatality count from the collapse of a building in Bangladesh,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0001064__en-en__flipped,a decade of imprisonment,10 years jail,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0001064__en-en__original,10 years jail,a decade of imprisonment,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0001066__en-en__flipped,the other Taleban,the other Taliban,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0001066__en-en__original,the other Taliban,the other Taleban,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0001125__en-en__flipped,A room,an indoor space,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0001125__en-en__original,an indoor space,A room,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0001173__en-en__flipped,Black and white picture,A black and white image,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0001173__en-en__original,A black and white image,Black and white picture,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0001187__en-en__flipped,A women,A woman,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0001187__en-en__original,A woman,A women,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0001272__en-en__flipped,A man,A guy,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0001272__en-en__original,A guy,A man,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0001289__en-en__flipped,at a building site,at a construction site,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0001289__en-en__original,at a construction site,at a building site,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0001292__en-en__flipped,in front of a ferris wheel,with a ferris wheel behind it,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0001292__en-en__original,with a ferris wheel behind it,in front of a ferris wheel,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0001293__en-en__flipped,on a dirt track,on a dirt course,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0001293__en-en__original,on a dirt course,on a dirt track,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0001298__en-en__flipped,A motorcycle,a motorbike,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0001298__en-en__original,a motorbike,A motorcycle,EQUIVALENCE,NEGATIVE_OTHER
+dico_phrasis_0001317__en-en__flipped,A close-up,A close-up view,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0001317__en-en__original,A close-up view,A close-up,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0001318__en-en__flipped,in a station,at a train station,EQUIVALENCE,BACKWARD_ENTAILMENT
+dico_phrasis_0001318__en-en__original,at a train station,in a station,EQUIVALENCE,FORWARD_ENTAILMENT
+dico_phrasis_0001367__en-en__flipped,Hollywood star Paul Walker,' Fast &amp ; Furious ' star Paul Walker,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0001367__en-en__original,' Fast &amp ; Furious ' star Paul Walker,Hollywood star Paul Walker,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0001588__en-en__flipped,250 militants,Militants,BACKWARD_ENTAILMENT,FORWARD_ENTAILMENT
+dico_phrasis_0001588__en-en__original,Militants,250 militants,FORWARD_ENTAILMENT,BACKWARD_ENTAILMENT
+dico_phrasis_0001596__en-en__flipped,in clashes,in bomb attacks,BACKWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0001596__en-en__original,in bomb attacks,in clashes,FORWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0001649__en-en__flipped,Palestinian prisoner,26 Palestinian prisoners,BACKWARD_ENTAILMENT,FORWARD_ENTAILMENT
+dico_phrasis_0001649__en-en__original,26 Palestinian prisoners,Palestinian prisoner,FORWARD_ENTAILMENT,BACKWARD_ENTAILMENT
+dico_phrasis_0001657__en-en__flipped,Plane,Asiana jet,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0001657__en-en__original,Asiana jet,Plane,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0001664__en-en__flipped,gay marriage,on gay rights,BACKWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0001664__en-en__original,on gay rights,gay marriage,FORWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0001717__en-en__flipped,At least 13,At least 45,BACKWARD_ENTAILMENT,FORWARD_ENTAILMENT
+dico_phrasis_0001758__en-en__flipped,Man,A father,BACKWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0001758__en-en__original,A father,Man,FORWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0001760__en-en__flipped,on the floor,underneath a chair,BACKWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0001760__en-en__original,underneath a chair,on the floor,FORWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0001780__en-en__flipped,with wooden cabinets and furniture,with wood cabinets and dining table,BACKWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0001780__en-en__original,with wood cabinets and dining table,with wooden cabinets and furniture,FORWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0001826__en-en__flipped,a small airplane,near a small plane,BACKWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0001826__en-en__original,near a small plane,a small airplane,FORWARD_ENTAILMENT,NEGATIVE_OTHER
+dico_phrasis_0001907__en-en__flipped,moving,going down,BACKWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0001907__en-en__original,going down,moving,FORWARD_ENTAILMENT,EQUIVALENCE
+dico_phrasis_0001995__en-en__original,Russian Prime Minister,Russia,NEGATIVE_OTHER,FORWARD_ENTAILMENT
+dico_phrasis_0002012__en-en__original,six,4 militants,NEGATIVE_OTHER,BACKWARD_ENTAILMENT
+dico_phrasis_0002013__en-en__original,federal constitutional law,a treaty,NEGATIVE_OTHER,FORWARD_ENTAILMENT
+dico_phrasis_0002170__en-en__original,to Central African Republic,in Central African capital,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002203__en-en__original,10 young girls,nine,NEGATIVE_OTHER,FORWARD_ENTAILMENT
+dico_phrasis_0002296__en-en__original,in a shed,in a station,NEGATIVE_OTHER,FORWARD_ENTAILMENT
+dico_phrasis_0002305__en-en__original,on the branch,under the trees,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002353__en-en__original,is jumping,riding,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002422__en-en__original,Powerful 7.6 quake,Powerful 6.9 quake,NEGATIVE_OTHER,FORWARD_ENTAILMENT
+dico_phrasis_0002461__en-en__original,of 6.3 magnitude,of 6 magnitude,NEGATIVE_OTHER,FORWARD_ENTAILMENT
+dico_phrasis_0002474__en-en__original,Pat Rice,Arsenal great Rice,NEGATIVE_OTHER,BACKWARD_ENTAILMENT
+dico_phrasis_0002522__en-en__original,rise,inch higher,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002525__en-en__original,Next Iran nuclear talks,Iran Nuclear deal,NEGATIVE_OTHER,FORWARD_ENTAILMENT
+dico_phrasis_0002529__en-en__original,Most victims,38 bodies of victims,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002557__en-en__original,a blue visor,with a visor,NEGATIVE_OTHER,FORWARD_ENTAILMENT
+dico_phrasis_0002606__en-en__original,a white dog,another dog,NEGATIVE_OTHER,BACKWARD_ENTAILMENT
+dico_phrasis_0002661__en-en__original,A young laughing girl and a boy,A baby girl and little boy,NEGATIVE_OTHER,FORWARD_ENTAILMENT
+dico_phrasis_0002714__en-en__original,of Bangladesh clothes factory workers,in Bangladesh factory,NEGATIVE_OTHER,FORWARD_ENTAILMENT
+dico_phrasis_0002727__en-en__original,after deadly blast,to Texas blast site,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002803__en-en__original,as US Federal Reserve chief,as next Federal Reserve Chair,NEGATIVE_OTHER,FORWARD_ENTAILMENT
+dico_phrasis_0002820__en-en__original,in Iraq,across Iraq,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002832__en-en__original,to Boston bombing charges,in Boston Marathon bombing,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002850__en-en__original,labor,making progress,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002936__en-en__original,wins,is crowned,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002939__en-en__original,China 's 1st Pilot Free Trade Zone,Shanghai Free Trade Zone,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0002944__en-en__original,Hit,shot at,NEGATIVE_OTHER,BACKWARD_ENTAILMENT
+dico_phrasis_0002954__en-en__original,over sex claims,Over ` Sex Abuse ',NEGATIVE_OTHER,BACKWARD_ENTAILMENT
+dico_phrasis_0002963__en-en__original,6 March 2013,12 March 2013,NEGATIVE_OTHER,FORWARD_ENTAILMENT
+dico_phrasis_0003041__en-en__original,in front of a fountain,in front of a statue,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0003100__en-en__original,on the green hill,on a hillside,NEGATIVE_OTHER,FORWARD_ENTAILMENT
+dico_phrasis_0003121__en-en__original,inside a train station,at the train station,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0003137__en-en__original,A young woman,A man,NEGATIVE_OTHER,FORWARD_ENTAILMENT
+dico_phrasis_0003194__en-en__original,behind a fence,behind a metal gate,NEGATIVE_OTHER,BACKWARD_ENTAILMENT
+dico_phrasis_0003208__en-en__original,a gray jacket,in a pet jacket,NEGATIVE_OTHER,BACKWARD_ENTAILMENT
+dico_phrasis_0003248__en-en__original,A horse rider,A woman,NEGATIVE_OTHER,FORWARD_ENTAILMENT
+dico_phrasis_0003273__en-en__original,Two ducks,The birds,NEGATIVE_OTHER,EQUIVALENCE
+dico_phrasis_0003295__en-en__original,Large silver locomotive engine,of a silver train engine,NEGATIVE_OTHER,FORWARD_ENTAILMENT

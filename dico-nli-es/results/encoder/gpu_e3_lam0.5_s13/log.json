@@ -1,0 +1,72 @@
+{
+  "args": {
+    "model": "dccuchile/bert-base-spanish-wwm-cased",
+    "max_len": 48,
+    "batch_size": 16,
+    "epochs": 3,
+    "lr": 5e-05,
+    "lambda_cons": 0.5,
+    "seed": 13,
+    "threads": 2,
+    "tag": "gpu_e3_lam0.5_s13",
+    "results_dir": "/content/drive/MyDrive/Proyecto PLN/dico-nli-es/results/encoder",
+    "time_steps": 0,
+    "dry_run": false,
+    "final": false
+  },
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_minutes": 0.28942171335220335,
+      "ce": 1.0767875355255754,
+      "cons": 0.07656060594216554,
+      "raw": {
+        "wf1": 0.6237280278633,
+        "soft": 0.8852459016393442,
+        "hard": 0.7049180327868853
+      },
+      "sym": {
+        "wf1": 0.6136733978743796,
+        "soft": 0.9672131147540983,
+        "hard": 0.726775956284153
+      }
+    },
+    {
+      "epoch": 2,
+      "train_minutes": 0.28517717520395913,
+      "ce": 0.6006394291791735,
+      "cons": 0.12333914506414174,
+      "raw": {
+        "wf1": 0.7095889522972036,
+        "soft": 0.912568306010929,
+        "hard": 0.7814207650273224
+      },
+      "sym": {
+        "wf1": 0.7123726205442555,
+        "soft": 0.9781420765027322,
+        "hard": 0.819672131147541
+      }
+    },
+    {
+      "epoch": 3,
+      "train_minutes": 0.29078383843104044,
+      "ce": 0.27519604191184044,
+      "cons": 0.08146494225587082,
+      "raw": {
+        "wf1": 0.7361130749074137,
+        "soft": 0.8961748633879781,
+        "hard": 0.7704918032786885
+      },
+      "sym": {
+        "wf1": 0.7407288441005974,
+        "soft": 0.9398907103825137,
+        "hard": 0.7978142076502732
+      }
+    }
+  ],
+  "entorno": {
+    "dispositivo": "Tesla T4",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.22.1"
+  }
+}

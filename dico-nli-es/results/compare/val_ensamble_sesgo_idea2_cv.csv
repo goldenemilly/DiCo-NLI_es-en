@@ -1,0 +1,5 @@
+sistema,etapa,b por pliegue,WF1,Soft,Hard,F1_NEG,P_NEG,R_NEG,F1_EQ
+semilla media (sim.),sin sesgo (b = 0),,0.7742,0.9617,0.8306,0.5902,0.7103,0.5049,0.71
+semilla media (sim.),con sesgo elegido por CV,"[0.3, 0.2, 0.2, 0.3, 0.2]",0.7752,0.949,0.8233,0.5946,0.6628,0.5392,0.7193
+ensamble (sim.),sin sesgo (b = 0),,0.7829,0.9563,0.8361,0.6,0.6923,0.5294,0.7289
+ensamble (sim.),con sesgo elegido por CV,"[0.0, 0.9, 0.0, 0.0, 0.0]",0.7703,0.9399,0.8197,0.5714,0.6207,0.5294,0.7175
