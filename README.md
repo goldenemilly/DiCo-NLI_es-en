@@ -37,9 +37,26 @@ En ambos idiomas se compara, siempre con el **scorer oficial** (`evaluation_func
 dico-nli-es-en/
 ├── README.md
 ├── .gitignore
-├── dico-nli-es/         # Track 2 (español): BETO, notebooks, src/, evaluation_functions/, data/splits/, results/
-└── dico-nli-en/         # Track 1 (inglés):  BERT, notebooks, src/, evaluation_functions/, data/splits/, results/
+├── proyecto_final.py          # Script unificado reproducible (EDA, 4 modelos clásicos + BETO/BERT, métricas y gráficas)
+├── requirements.txt           # Dependencias para ejecutar proyecto_final.py
+├── reporte_tecnico.pdf        # Reporte técnico formal del Proyecto Final (9 págs., fuente en reporte_tecnico.tex)
+├── presentacion_oral.pdf      # Presentación ejecutiva (10 diapositivas, fuente en presentacion_oral.tex)
+├── figuras/                   # Gráficas diagnósticas y de EDA (300 DPI)
+├── resultados_proyecto/       # Tablas CSV/JSON de métricas en entrenamiento y prueba (ES y EN)
+├── dico-nli-es/               # Track 2 (español): BETO, notebooks, src/, evaluation_functions/, data/splits/, results/
+└── dico-nli-en/               # Track 1 (inglés):  BERT, notebooks, src/, evaluation_functions/, data/splits/, results/
 ```
+
+## Ejecución rápida del Proyecto Final (`proyecto_final.py`)
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+python proyecto_final.py
+```
+
+El script descarga automáticamente los CSV oficiales si no están presentes, ejecuta el EDA y la limpieza sin *data leakage*, entrena y evalúa los 4 modelos clásicos (LR, HGB, SVM-RBF, Random Forest) junto con las corridas de BETO/BERT (`E1`–`E4`), y regenera `resultados_proyecto/` y `figuras/`.
 
 ## Cómo ejecutar cada versión
 
@@ -55,4 +72,4 @@ pip install -r requirements.txt
 
 ## Autoría
 
-**Fernando Tapia Martínez** y **Adam Edmundo León Navarrete** — Instituto de Investigaciones en Matemáticas Aplicadas y en Sistemas (IIMAS), UNAM.
+**Fernando Tapia Martínez**, **Alan Magno Martínez Muñoz** y **Adam Edmundo León Navarrete** — Instituto de Investigaciones en Matemáticas Aplicadas y en Sistemas (IIMAS), UNAM.
