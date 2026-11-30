@@ -27,7 +27,7 @@
 \fancyfoot[L]{{\fontsize{10pt}{10pt}\selectfont P á g i n a}\hspace{0.6em}|~{\fontsize{10pt}{10pt}\selectfont\thepage}}
 \fancyfoot[R]{\includegraphics[width=0.65cm]{log iimas negro.png}}
 
-\captionsetup{font=small, labelfont=bf}
+\captionsetup{font=small}
 \setlength{\parskip}{0.4em}
 \setlength{\parindent}{0pt}
 
@@ -35,7 +35,7 @@
 \decimalpoint
 
 % ============================================================================
-% PORTADA (Formato oficial LCD - IIMAS, UNAM)
+% PORTADA
 % ============================================================================
 \newgeometry{top=0cm,bottom=2cm,left=2.8cm,right=2.8cm}
 \begin{titlepage}
@@ -49,11 +49,11 @@
     {\fontsize{15pt}{17pt}\selectfont Instituto de Investigaciones en Matemáticas Aplicadas y en Sistemas}\\[0.6cm]
     {\fontsize{15pt}{17pt}\selectfont Licenciatura en Ciencia de Datos}\\[1.4cm]
     {\fontsize{14pt}{16pt}\selectfont Aprendizaje de Máquinas}\\[0.6cm]
-    {\fontsize{14pt}{18pt}\selectfont\bfseries Proyecto Final: Inferencia Textual con Consistencia Direccional (DiCo-NLI) en Español e Inglés}\\[0.3cm]
-    {\fontsize{11pt}{14pt}\selectfont Modelado Predictivo, Evaluación Comparativa de Algoritmos Clásicos vs.\ Transformers y Análisis de Consistencia Direccional}\\[2.2cm]
+    {\fontsize{14pt}{18pt}\selectfont Proyecto Final: Inferencia Textual con Consistencia Direccional (DiCo-NLI) en Español e Inglés}\\[0.3cm]
+    {\fontsize{11pt}{14pt}\selectfont Modelado predictivo, evaluación comparativa de algoritmos clásicos frente a Transformers y análisis de consistencia direccional}\\[2.2cm]
     \begin{center}
         \fontsize{12pt}{16pt}\selectfont
-        \textbf{Integrantes:}\\
+        Integrantes:\\
         Fernando Tapia Martínez\\
         Alan Magno Martínez Muñoz\\
         Adam Edmundo León Navarrete\\[0.4cm]
@@ -70,30 +70,29 @@
 % RESUMEN EJECUTIVO
 % ============================================================================
 \section*{Resumen Ejecutivo}
-\addcontentsline{toc}{section}{Resumen Ejecutivo}
 
-Este reporte presenta un estudio aplicado de extremo a extremo sobre la tarea \textbf{DiCo-NLI} (\textit{Directional Consistency in Natural Language Inference}, SemEval-2027 Task 2) bajo el paradigma de clasificación supervisada multiclase en dos pistas monolingües: \textbf{español} (Track 2, $n=3{,}028$ entrenamiento limpio / $660$ prueba oficial) e \textbf{inglés} (Track 1, $n=3{,}029$ / $660$). Tras un análisis exploratorio riguroso que identifica y neutraliza fuentes críticas de fuga de datos (\textit{data leakage}) ---como la columna \texttt{reverse\_pair\_id} ausente únicamente en la clase negativa y el solapamiento textual entre entrenamiento y prueba---, se construye un flujo reproducible con partición agrupada por par (\texttt{StratifiedGroupKFold}) y escalamiento Z-score ajustado exclusivamente en entrenamiento.
+En este trabajo se aborda la tarea DiCo-NLI (Directional Consistency in Natural Language Inference, SemEval-2027 Task 2) como un problema de clasificación supervisada multiclase en dos pistas monolingües: español (Track 2, con 3,028 instancias limpias en entrenamiento y 660 en prueba oficial) e inglés (Track 1, con 3,029 y 660 instancias respectivamente). Durante el análisis exploratorio se detectaron y corrigieron dos fuentes importantes de fuga de datos: la columna \texttt{reverse\_pair\_id}, que solo aparece vacía en la clase negativa, y un pequeño conjunto de pares cuyo texto se repetía entre entrenamiento y prueba. Para evitar fugas adicionales, toda la selección de hiperparámetros se realizó con una partición agrupada por par (\texttt{StratifiedGroupKFold}) y con estandarización Z-score ajustada únicamente sobre entrenamiento.
 
-Se comparan bajo idénticas condiciones \textbf{cuatro algoritmos clásicos} sobre 26 rasgos léxico-estructurales y bolsa de palabras de diferencias (Regresión Logística $L_2$, \texttt{HistGradientBoosting}, SVM con kernel RBF y Random Forest) frente a \textbf{modelos Transformer afinados} (BETO para español y BERT para inglés, 5 semillas), evaluando además dos mecanismos de consistencia direccional: \textbf{simetrización en inferencia} y \textbf{regularización por pérdida KL simétrica}. Los resultados demuestran que \textbf{E2 (BETO/BERT + simetrización)} es consistentemente superior en ambos idiomas: alcanza en español \textbf{Accuracy $= 0.745$}, \textbf{Weighted F1 $= 0.745$}, \textbf{AUC-ROC macro $= 0.916$} y \textbf{HardCons $= 0.783$} ($+0.096$ WF1 y $+0.075$ HardCons frente al mejor baseline clásico, IC 95\% excluye 0); en inglés logra \textbf{Accuracy $= 0.719$}, \textbf{Weighted F1 $= 0.719$}, \textbf{AUC-ROC $= 0.901$} y \textbf{HardCons $= 0.765$} ($+0.089$ WF1 y $+0.083$ HardCons). La ganancia proviene principalmente de pares sin inclusión léxica ($+12.6$ pts en español y $+12.0$ pts en inglés), mientras que la simetrización en inferencia aporta prácticamente toda la mejora en consistencia sin costo en F1.
+Bajo las mismas condiciones de partición se compararon cuatro algoritmos clásicos entrenados sobre 26 rasgos léxico-estructurales y bolsa de palabras de diferencias (Regresión Logística $L_2$, \texttt{HistGradientBoosting}, SVM con kernel RBF y Random Forest) frente a modelos Transformer afinados (BETO para español y BERT para inglés, promediados sobre 5 semillas). Además, se evaluaron dos formas de promover consistencia direccional: la simetrización de probabilidades en inferencia y una pérdida de divergencia KL simétrica durante el entrenamiento. En ambos idiomas el mejor desempeño lo obtuvo el sistema E2 (BETO o BERT con simetrización en inferencia). En español alcanzó Accuracy de 0.745, Weighted F1 de 0.745, AUC-ROC macro de 0.916 y HardCons de 0.783 (+0.096 en WF1 y +0.075 en HardCons respecto al mejor modelo clásico, con intervalos de confianza al 95\% por bootstrap que excluyen cero). En inglés obtuvo Accuracy de 0.719, Weighted F1 de 0.719, AUC-ROC de 0.901 y HardCons de 0.765 (+0.089 en WF1 y +0.083 en HardCons). La mayor parte de la mejora ocurre en pares sin inclusión léxica (+12.6 puntos porcentuales en español y +12.0 en inglés), y el post-procesamiento simétrico aporta prácticamente toda la ganancia en consistencia sin perjudicar el F1.
 
 % ============================================================================
 % 1. PLANTEAMIENTO DEL PROBLEMA Y DESCRIPCIÓN DEL DATASET
 % ============================================================================
 \section{Planteamiento del Problema y Descripción del Dataset}
 
-\subsection{Justificación y Relevancia del Problema}
-La Inferencia en Lenguaje Natural (NLI, por sus siglas en inglés) consiste en determinar la relación lógica entre un par de expresiones textuales $(t_1, t_2)$. En aplicaciones reales ---como verificación de hechos, recuperación de información semántica, sistemas de pregunta-respuesta y detección de contradicciones en textos legales o biomédicos--- no basta con clasificar acertadamente un par aislado: un modelo confiable debe respetar las \textbf{propiedades lógicas de inversión direccional}. Específicamente, si $t_1$ implica hacia adelante a $t_2$ (\texttt{FORWARD\_ENTAILMENT}), al invertir el orden del par $(t_2, t_1)$ el modelo debe predecir implicación inversa (\texttt{BACKWARD\_ENTAILMENT}); del mismo modo, una relación de equivalencia (\texttt{EQUIVALENCE}) debe ser simétrica en ambas direcciones.
+\subsection{Justificación y relevancia del problema}
+La Inferencia en Lenguaje Natural (NLI) busca determinar la relación lógica que existe entre dos expresiones textuales $(t_1, t_2)$. En tareas prácticas como verificación de hechos, recuperación semántica o detección de contradicciones en documentos, no basta con acertar la etiqueta de un par aislado; un sistema confiable debe mantener coherencia cuando se invierte el orden de entrada. Si $t_1$ implica hacia adelante a $t_2$ (\texttt{FORWARD\_ENTAILMENT}), entonces al presentar $(t_2, t_1)$ el modelo debe predecir implicación inversa (\texttt{BACKWARD\_ENTAILMENT}). De manera análoga, si dos expresiones son equivalentes (\texttt{EQUIVALENCE}), la relación debe mantenerse en ambas direcciones.
 
-Los clasificadores estándar entrenados instancia por instancia suelen violar esta restricción con frecuencia, produciendo predicciones lógicamente contradictorias sobre un mismo par. La tarea compartida \textbf{SemEval-2027 Task 2: DiCo-NLI}\footnote{\url{https://inigolopezgazpio.net/SemEval-2027-Task-2-DiCo-NLI/}} formaliza este reto como un problema de \textbf{clasificación supervisada de 4 clases}:
+Los clasificadores entrenados instancia por instancia suelen romper esta simetría con facilidad y generan predicciones contradictorias sobre un mismo par. La competencia SemEval-2027 Task 2 (DiCo-NLI)\footnote{\url{https://inigolopezgazpio.net/SemEval-2027-Task-2-DiCo-NLI/}} plantea este problema como una clasificación supervisada en cuatro clases:
 \begin{itemize}[leftmargin=1.4em, itemsep=1pt]
-    \item \texttt{EQUIVALENCE}: $t_1$ y $t_2$ son semánticamente equivalentes (relación simétrica).
-    \item \texttt{FORWARD\_ENTAILMENT}: $t_1$ implica a $t_2$, pero no recíprocamente ($t_1 \Rightarrow t_2$).
-    \item \texttt{BACKWARD\_ENTAILMENT}: $t_2$ implica a $t_1$, pero no recíprocamente ($t_2 \Rightarrow t_1$).
-    \item \texttt{NEGATIVE\_OTHER}: pares negativos o de ruido provenientes de PhrasIS sin implicación direccional reversible.
+    \item \texttt{EQUIVALENCE}: $t_1$ y $t_2$ expresan el mismo significado en ambas direcciones.
+    \item \texttt{FORWARD\_ENTAILMENT}: $t_1$ implica a $t_2$, pero no a la inversa ($t_1 \Rightarrow t_2$).
+    \item \texttt{BACKWARD\_ENTAILMENT}: $t_2$ implica a $t_1$, pero no a la inversa ($t_2 \Rightarrow t_1$).
+    \item \texttt{NEGATIVE\_OTHER}: pares negativos o sin relación direccional reversible provenientes de PhrasIS.
 \end{itemize}
 
-\subsection{Fuente de Datos, Tamaño de Muestra y Diccionario de Variables}
-Los datos provienen del lanzamiento oficial público \texttt{final\_data/} de SemEval-2027 Task 2 (derivado de PhrasIS con validación por expertos bilingües). Cada pista cuenta originalmente con \textbf{3,042 instancias} en entrenamiento y \textbf{660 instancias} en el conjunto de desarrollo oficial (\texttt{dev}, reservado exclusivamente como prueba final). La Tabla~\ref{tab:diccionario} detalla el esquema original del archivo CSV y las variables ingenierizadas.
+\subsection{Fuente de datos, tamaño de muestra y diccionario de variables}
+Los archivos provienen de la distribución pública \texttt{final\_data/} de SemEval-2027 Task 2, construida a partir de PhrasIS con validación de expertos bilingües. Cada pista contiene originalmente 3,042 filas en entrenamiento y 660 filas en el conjunto de desarrollo oficial (\texttt{dev}), el cual se reservó exclusivamente como prueba final. En la Tabla~\ref{tab:diccionario} se describen tanto las columnas originales de los archivos CSV como los grupos de variables generadas para los modelos clásicos.
 
 \begin{table}[htbp]
 \centering
@@ -103,14 +102,14 @@ Los datos provienen del lanzamiento oficial público \texttt{final\_data/} de Se
 \setlength{\tabcolsep}{3.5pt}
 \begin{tabular}{@{}lllp{5.8cm}@{}}
 \toprule
-\textbf{Variable} & \textbf{Tipo} & \textbf{Rol en el modelado} & \textbf{Descripción} \\
+Variable & Tipo & Rol en el modelado & Descripción \\
 \midrule
 \texttt{instance\_id} & Texto (ID) & Identificador / scorer & Identificador único de cada instancia ordenada $(t_1, t_2)$. \\
 \texttt{pair\_id} & Texto (ID) & Agrupación / simetrización & Identificador del par no ordenado; agrupa $(t_1, t_2)$ y $(t_2, t_1)$. \\
 \texttt{text1\_lang}, \texttt{text2\_lang} & Categórica & Metadato constante & Idioma de las expresiones (\texttt{es} en Track 2; \texttt{en} en Track 1). \\
-\texttt{text1}, \texttt{text2} & Texto libre & \textbf{Entradas únicas} & Frases nominales o cláusulas cortas a evaluar. \\
-\texttt{reverse\_pair\_id} & Texto (ID) & \textbf{Excluida (leakage)} & ID de la instancia inversa; es \texttt{NaN} en 100\% de \texttt{NEGATIVE\_OTHER}. \\
-\texttt{label} & Categórica & \textbf{Variable objetivo} & Clase real en \{EQUIV., FORWARD, BACKWARD, NEG\_OTHER\}. \\
+\texttt{text1}, \texttt{text2} & Texto libre & Entradas únicas & Frases nominales o cláusulas cortas a evaluar. \\
+\texttt{reverse\_pair\_id} & Texto (ID) & Excluida (leakage) & ID de la instancia inversa; es \texttt{NaN} en 100\% de \texttt{NEGATIVE\_OTHER}. \\
+\texttt{label} & Categórica & Variable objetivo & Clase real en \{EQUIV., FORWARD, BACKWARD, NEG\_OTHER\}. \\
 \midrule
 \multicolumn{4}{@{}l}{\textit{Variables explicativas ingenierizadas para modelos clásicos (26 numéricas + BoW binario de diferencias):}} \\
 \texttt{tok\_t1, tok\_t2, diff\_tok, ratio\_tok} & Numérica (4) & Rasgos de longitud & Conteo, diferencia y razón de tokens en $t_1$ y $t_2$. \\
@@ -129,13 +128,14 @@ Los datos provienen del lanzamiento oficial público \texttt{final\_data/} de Se
 % ============================================================================
 \section{Análisis Exploratorio de Datos (EDA) y Limpieza}
 
-\subsection{Balance de Clases, Faltantes, Outliers y Prevención de Data Leakage}
-El análisis exploratorio en ambos idiomas reveló cuatro hallazgos metodológicos críticos:
+\subsection{Balance de clases, valores faltantes, outliers y prevención de fugas}
+Al inspeccionar los conjuntos de entrenamiento y prueba de ambos idiomas se observaron cuatro aspectos importantes para el diseño experimental:
+
 \begin{enumerate}[leftmargin=1.4em, itemsep=2pt]
-    \item \textbf{Distribución moderadamente desbalanceada:} Como muestra la Figura~\ref{fig:eda1}A, en ambos idiomas \texttt{FORWARD} y \texttt{BACKWARD} representan exactamente $28.9\%$ cada una (por simetría de pares), \texttt{EQUIVALENCE} $26.4\%$ y \texttt{NEGATIVE\_OTHER} únicamente $15.8\%$ en entrenamiento ($16.1\%$ en \texttt{dev}). Este desbalance en la clase negativa justifica reportar tanto F1 macro como F1 ponderado y curvas Precision-Recall por clase.
-    \item \textbf{Valores faltantes como trampa de \textit{data leakage}:} Las columnas \texttt{text1}, \texttt{text2} y \texttt{label} no presentan ningún valor nulo. Sin embargo, \texttt{reverse\_pair\_id} registra exactamente \textbf{478 nulos en entrenamiento y 106 en \texttt{dev}} en ambos idiomas, lo que coincide al 100\% con la clase \texttt{NEGATIVE\_OTHER} (instancias sin par inverso). De igual forma, el número de filas por \texttt{pair\_id} es $2$ para clases reversibles y $1$ para negativos. Por rigor metodológico, \texttt{reverse\_pair\_id}, el sufijo de \texttt{instance\_id} y la cardinalidad del grupo se excluyen estrictamente como predictores.
-    \item \textbf{Solapamiento textual entre entrenamiento y prueba:} Al auditar pares exactos $(t_1, t_2)$ en minúsculas, se detectaron \textbf{7 \texttt{pair\_id}} de entrenamiento cuyo texto aparecía también en \texttt{dev} (\textbf{14 filas en español} y \textbf{13 filas en inglés}). Se descartaron los pares completos del entrenamiento, quedando \textbf{3,028 filas limpias en español} y \textbf{3,029 en inglés}.
-    \item \textbf{Detección de \textit{outliers} de longitud:} Las frases son breves (mediana de 3 tokens en ambos idiomas; $Q_1=2$, $Q_3=5$ en ES y $Q_3=4$ en EN). Bajo la regla $1.5 \times \text{IQR}$, los valores atípicos superiores ($>9.5$ tokens en ES, máx.\ 13; $>7.0$ en EN, máx.\ 15) representan apenas $0.90\%$ (55 textos) en español y $0.38\%$ (23 textos) en inglés (Figura~\ref{fig:eda2}B). Dado que corresponden a sintagmas nominales complejos legítimos y no a errores de captura, se conservan íntegramente.
+    \item Distribución de clases: como se aprecia en la Figura~\ref{fig:eda1}A, en las dos pistas \texttt{FORWARD} y \texttt{BACKWARD} representan exactamente 28.9\% cada una debido a que los pares reversibles aparecen en ambas direcciones, \texttt{EQUIVALENCE} ocupa 26.4\% y \texttt{NEGATIVE\_OTHER} solo 15.8\% en entrenamiento (16.1\% en \texttt{dev}). Este desbalance en la clase negativa hace necesario reportar tanto F1 macro como F1 ponderado y revisar curvas Precision-Recall por clase.
+    \item Valores faltantes y riesgo de data leakage: las columnas \texttt{text1}, \texttt{text2} y \texttt{label} no tienen valores nulos. Sin embargo, \texttt{reverse\_pair\_id} presenta exactamente 478 valores nulos en entrenamiento y 106 en \texttt{dev} en los dos idiomas, lo cual coincide por completo con las instancias de \texttt{NEGATIVE\_OTHER}. De modo similar, cada \texttt{pair\_id} tiene dos filas en clases reversibles y solo una en la clase negativa. Por esta razón se excluyeron \texttt{reverse\_pair\_id}, el sufijo de \texttt{instance\_id} y el conteo de filas por par como predictores en todos los modelos.
+    \item Solapamiento textual entre entrenamiento y prueba: al comparar los pares $(t_1, t_2)$ en minúsculas se encontraron 7 \texttt{pair\_id} de entrenamiento cuyo texto aparecía también en \texttt{dev} (14 filas en español y 13 en inglés). Estos pares completos se eliminaron del entrenamiento, dejando 3,028 instancias limpias en español y 3,029 en inglés.
+    \item Valores atípicos en longitud: las frases son cortas, con mediana de 3 tokens en ambos idiomas ($Q_1=2$, $Q_3=5$ en español y $Q_3=4$ en inglés). Aplicando la regla $1.5 \times \text{IQR}$, los textos atípicos superiores ($>9.5$ tokens en español, máximo 13; $>7.0$ en inglés, máximo 15) representan apenas 0.90\% (55 textos) en español y 0.38\% (23 textos) en inglés (Figura~\ref{fig:eda2}B). Como se trata de frases nominales válidas y no de ruido de captura, se conservaron sin recorte.
 \end{enumerate}
 
 \begin{figure}[htbp]
@@ -145,13 +145,15 @@ El análisis exploratorio en ambos idiomas reveló cuatro hallazgos metodológic
     \label{fig:eda1}
 \end{figure}
 
-\subsection{Señal Léxica y Correlaciones entre Características}
-La Figura~\ref{fig:eda1}B--C evidencia la estructura central del problema: cuando $t_1 \subset t_2$, más del $83\%$ de los casos en español ($88.2\%$ en inglés) son \texttt{BACKWARD\_ENTAILMENT}, y recíprocamente cuando $t_2 \subset t_1$ ($83.4\%$ ES, $88.8\%$ EN son \texttt{FORWARD}). En cambio, en pares con \textbf{solape parcial} o \textbf{sin solape léxico} ---que constituyen el $67.6\%$ del \texttt{dev} en español ($446/660$) y el $72.1\%$ en inglés ($476/660$)--- las cuatro clases se reparten casi uniformemente, demostrando que las heurísticas superficiales son insuficientes y que se requiere comprensión semántica. La Figura~\ref{fig:eda2}A confirma correlaciones fuertes entre rasgos de cobertura y longitud (e.g., \texttt{jaccard} con \texttt{cov\_t1}/\texttt{cov\_t2}, $r=0.86$, y \texttt{diff\_tok} con \texttt{ratio\_tok}, $r=0.83$), lo cual justifica el uso de regularización $L_2$ en modelos lineales y algoritmos no lineales robustos a colinealidad.
+\subsection{Relación léxica y correlaciones entre variables}
+La Figura~\ref{fig:eda1}B--C muestra el comportamiento central del conjunto de datos. Cuando el conjunto de palabras de $t_1$ está contenido estrictamente en $t_2$, más del 83\% de los casos en español (88.2\% en inglés) corresponden a \texttt{BACKWARD\_ENTAILMENT}, y lo simétrico sucede cuando $t_2 \subset t_1$ (83.4\% en español y 88.8\% en inglés son \texttt{FORWARD}). En cambio, cuando hay solape parcial o no existe solape léxico, las cuatro clases se distribuyen de forma mucho más pareja. Estos pares sin inclusión léxica representan el 67.6\% del \texttt{dev} en español (446 de 660) y el 72.1\% en inglés (476 de 660), por lo que las heurísticas superficiales resultan insuficientes y es necesario modelar relaciones semánticas.
+
+Por otro lado, la Figura~\ref{fig:eda2}A muestra correlaciones altas entre varios rasgos numéricos de cobertura y longitud, por ejemplo entre \texttt{jaccard} y \texttt{cov\_t1}/\texttt{cov\_t2} ($r=0.86$) o entre \texttt{diff\_tok} y \texttt{ratio\_tok} ($r=0.83$). Esta colinealidad motiva el uso de regularización $L_2$ en el modelo lineal y la comparación con algoritmos no lineales menos sensibles a correlaciones entre variables.
 
 \begin{figure}[htbp]
     \centering
     \includegraphics[width=0.86\textwidth]{figuras/fig2_eda_correlacion_outliers.png}
-    \caption{(A) Matriz de correlación de los 12 rasgos numéricos más informativos en español; (B) diagramas de caja de longitud en tokens mostrando la detección de valores atípicos por $1.5 \times \text{IQR}$.}
+    \caption{(A) Matriz de correlación de los 12 rasgos numéricos más informativos en español; (B) diagramas de caja de longitud en tokens mostrando los valores atípicos según $1.5 \times \text{IQR}$.}
     \label{fig:eda2}
 \end{figure}
 
@@ -160,110 +162,110 @@ La Figura~\ref{fig:eda1}B--C evidencia la estructura central del problema: cuand
 % ============================================================================
 \section{Metodología, Preprocesamiento y Fundamento Matemático}
 
-\subsection{Partición Reproducible y Prevención de Fugas}
-Para evitar que un mismo par lógico aparezca en entrenamiento y validación, se empleó \texttt{StratifiedGroupKFold(n\_splits=7, shuffle=True, random\_state=13)} agrupando por \texttt{pair\_id} y estratificando por \texttt{label}. El primer pliegue conforma el conjunto de validación interno (\texttt{val}: 434 filas / 251 pares) y los seis restantes el subconjunto de ajuste (\texttt{train\_fit}: 2,594 filas en ES, 2,595 en EN). El escalador Z-score (\texttt{StandardScaler}, $z = (x-\mu)/\sigma$) y los vectorizadores binarios (\texttt{CountVectorizer}) se ajustan \textbf{estrictamente sobre los datos de entrenamiento} en cada fase. Todas las decisiones de hiperparámetros se tomaron exclusivamente sobre \texttt{val} maximizando \texttt{HardCons} (con desempate por \texttt{Weighted F1}); el conjunto oficial \texttt{dev} (660 filas / 383 pares) permaneció intacto hasta la evaluación final tras reentrenar sobre todo el entrenamiento limpio.
+\subsection{Partición reproducible y control de fugas}
+Para garantizar que las dos direcciones de un mismo par nunca quedaran separadas entre entrenamiento y validación, se utilizó \texttt{StratifiedGroupKFold(n\_splits=7, shuffle=True, random\_state=13)} agrupando por \texttt{pair\_id} y estratificando por \texttt{label}. El primer bloque sirvió como conjunto de validación interno (\texttt{val}, 434 filas y 251 pares) y los seis restantes como entrenamiento (\texttt{train\_fit}, 2,594 filas en español y 2,595 en inglés). Tanto el escalador Z-score (\texttt{StandardScaler}, $z = (x-\mu)/\sigma$) como los vectorizadores binarios (\texttt{CountVectorizer}) se ajustaron únicamente sobre entrenamiento en cada etapa. Todos los hiperparámetros se eligieron en \texttt{val} maximizando \texttt{HardCons} (con \texttt{Weighted F1} como desempate). Una vez elegidas las configuraciones, cada modelo se reentrenó sobre todo el entrenamiento limpio y se evaluó una sola vez en \texttt{dev} (660 filas, 383 pares).
 
-\subsection{Fundamento Matemático de los Modelos Comparados}
-Se evaluaron cinco familias algorítmicas distintas bajo condiciones idénticas de partición:
+\subsection{Fundamento matemático de los modelos comparados}
+Se evaluaron cinco familias de algoritmos bajo la misma partición:
 \begin{enumerate}[leftmargin=1.4em, itemsep=2pt]
-    \item \textbf{Regresión Logística Multinomial $L_2$ (Baseline del repositorio):} Modela $P(y=k \mid \mathbf{x}) = \frac{\exp(\mathbf{w}_k^\top \mathbf{x} + b_k)}{\sum_{j=1}^K \exp(\mathbf{w}_j^\top \mathbf{x} + b_j)}$ sobre el espacio combinado de 26 rasgos estandarizados + BoW diferencial (1,003 cols.\ en ES; 1,076 en EN), minimizando la entropía cruzada regularizada $\mathcal{L}(\mathbf{W}) = -\sum_{i=1}^n \log P(y_i \mid \mathbf{x}_i) + \frac{1}{2C}\|\mathbf{W}\|_F^2$. En validación se seleccionó $C=3.0$ en ambos idiomas (de $\{0.03, 0.1, 0.3, 1.0, 3.0\}$).
-    \item \textbf{HistGradientBoostingClassifier:} Construye un ensamble aditivo $F_M(\mathbf{x}) = \sum_{m=1}^M \eta \, h_m(\mathbf{x})$ mediante descenso de gradiente funcional sobre árboles de decisión discretizados en histogramas. Se ajustó $(\text{max\_depth}, \eta) \in \{(3, 0.08), (4, 0.08), (6, 0.05)\}$, resultando $(6, 0.05)$ en ES y $(3, 0.08)$ en EN.
-    \item \textbf{Máquina de Vectores de Soporte con Kernel RBF (SVM-RBF):} Proyecta los 26 rasgos estandarizados a un espacio de Hilbert de dimensión infinita mediante $K(\mathbf{x}, \mathbf{x}') = \exp(-\gamma \|\mathbf{x}-\mathbf{x}'\|^2)$, maximizando el margen de separación con penalización de holgura $C$ (seleccionado $C=1.0$ en ES y EN entre $\{0.5, 1.0, 3.0\}$) y calibración de probabilidades de Platt.
-    \item \textbf{Random Forest:} Ensamble \textit{bagging} de $B=300$ árboles de decisión entrenados sobre muestras bootstrap y subconjuntos aleatorios de rasgos, reduciendo varianza por promediado de probabilidades. Se ajustó \texttt{max\_depth} $\in \{8, 12, \text{None}\}$, eligiendo \texttt{None} en ES y $8$ en EN.
-    \item \textbf{Encoders Transformer afinados (BETO para ES y BERT para EN):} Modelos preentrenados de arquitectura Transformer (\texttt{dccuchile/bert-base-spanish-wwm-cased}, 110M parámetros, y \texttt{bert-base-cased}, 108M parámetros) basados en autoatención multicabeza $\text{Attention}(Q,K,V) = \text{softmax}\!\left(\frac{QK^\top}{\sqrt{d_k}}\right)V$ con cabeza lineal $768 \to 4$. Se entrenaron durante 3 épocas (AdamW, $lr=5\times 10^{-5}$, \textit{weight decay} $0.01$, 10\% \textit{warmup}, 5 semillas: 13--17) en GPU Colab (ES) y Apple Silicon MPS (EN).
+    \item Regresión Logística Multinomial $L_2$ (baseline del repositorio): estima la probabilidad de cada clase mediante $P(y=k \mid \mathbf{x}) = \frac{\exp(\mathbf{w}_k^\top \mathbf{x} + b_k)}{\sum_{j=1}^K \exp(\mathbf{w}_j^\top \mathbf{x} + b_j)}$ sobre los 26 rasgos estandarizados concatenados con la bolsa de palabras diferencial (1,003 columnas en español y 1,076 en inglés), minimizando $\mathcal{L}(\mathbf{W}) = -\sum_{i=1}^n \log P(y_i \mid \mathbf{x}_i) + \frac{1}{2C}\|\mathbf{W}\|_F^2$. En validación se seleccionó $C=3.0$ en ambos idiomas dentro de $\{0.03, 0.1, 0.3, 1.0, 3.0\}$.
+    \item HistGradientBoostingClassifier: construye un modelo aditivo $F_M(\mathbf{x}) = \sum_{m=1}^M \eta \, h_m(\mathbf{x})$ por descenso de gradiente funcional sobre árboles de decisión discretizados en histogramas usando los 26 rasgos numéricos. Se exploró $(\text{max\_depth}, \eta) \in \{(3, 0.08), (4, 0.08), (6, 0.05)\}$, eligiendo $(6, 0.05)$ en español y $(3, 0.08)$ en inglés.
+    \item Máquina de Vectores de Soporte con Kernel RBF (SVM-RBF): proyecta los 26 rasgos estandarizados mediante el núcleo radial $K(\mathbf{x}, \mathbf{x}') = \exp(-\gamma \|\mathbf{x}-\mathbf{x}'\|^2)$ para maximizar el margen de separación sujeto a la penalización $C$, con calibración de probabilidades de Platt. Se evaluó $C \in \{0.5, 1.0, 3.0\}$ y resultó ganador $C=1.0$ en los dos idiomas.
+    \item Random Forest: combina $B=300$ árboles entrenados sobre muestras bootstrap y subconjuntos aleatorios de variables para reducir varianza al promediar sus probabilidades. Entre \texttt{max\_depth} $\in \{8, 12, \text{None}\}$, en validación se eligió \texttt{None} en español y $8$ en inglés.
+    \item Encoders Transformer afinados (BETO para español y BERT para inglés): modelos preentrenados de 12 capas (\texttt{dccuchile/bert-base-spanish-wwm-cased} con 110M parámetros y \texttt{bert-base-cased} con 108M parámetros) basados en autoatención escalada $\text{Attention}(Q,K,V) = \text{softmax}\!\left(\frac{QK^\top}{\sqrt{d_k}}\right)V$ y una capa lineal de clasificación $768 \to 4$. Se afinaron durante 3 épocas con AdamW ($lr=5\times 10^{-5}$, weight decay $0.01$, calentamiento de 10\%, 5 semillas: 13 a 17) en GPU Colab para español y Apple Silicon MPS para inglés.
 \end{enumerate}
 
-\subsection{Mecanismos de Consistencia Direccional y Métricas de Evaluación}
-Para imponer consistencia direccional en pares completos $(x, x_{\text{rev}})$ agrupados por \texttt{pair\_id}, definimos la permutación $\operatorname{Rev}$ que fija \texttt{EQUIVALENCE} y \texttt{NEGATIVE\_OTHER} e intercambia \texttt{FORWARD} $\leftrightarrow$ \texttt{BACKWARD}:
+\subsection{Mecanismos de consistencia direccional y métricas de evaluación}
+Sea $\operatorname{Rev}$ la permutación sobre las cuatro clases que deja fijas \texttt{EQUIVALENCE} y \texttt{NEGATIVE\_OTHER} e intercambia \texttt{FORWARD} con \texttt{BACKWARD}. Para pares completos $(x, x_{\text{rev}})$ agrupados por \texttt{pair\_id} se probaron dos mecanismos:
 \begin{itemize}[leftmargin=1.4em, itemsep=1pt]
-    \item \textbf{Simetrización en inferencia (E2, E4 y modelos clásicos + sim.):} Post-procesamiento sin reentrenamiento que promedia las distribuciones compatibles: $p_{\text{sym}}(x) = \frac{1}{2}\big[p(x) + \operatorname{Rev}(p(x_{\text{rev}}))\big]$.
-    \item \textbf{Pérdida de consistencia KL simétrica en entrenamiento (E3, E4):} Añade al objetivo de entropía cruzada el término $\lambda \cdot \frac{1}{2}\big[D_{\text{KL}}(p(x)\,\|\,q) + D_{\text{KL}}(q\,\|\,p(x))\big]$ con $q=\operatorname{Rev}(p(x_{\text{rev}}))$ y $\lambda=0.5$.
+    \item Simetrización en inferencia (E2, E4 y modelos clásicos con simetrización): promedia las probabilidades sin necesidad de reentrenar, calculando $p_{\text{sym}}(x) = \frac{1}{2}\big[p(x) + \operatorname{Rev}(p(x_{\text{rev}}))\big]$.
+    \item Pérdida KL simétrica en entrenamiento (E3 y E4): suma a la entropía cruzada el término $\lambda \cdot \frac{1}{2}\big[D_{\text{KL}}(p(x)\,\|\,q) + D_{\text{KL}}(q\,\|\,p(x))\big]$ con $q=\operatorname{Rev}(p(x_{\text{rev}}))$ y $\lambda=0.5$.
 \end{itemize}
-Además de las métricas estándar obligatorias (\textbf{Accuracy}, \textbf{Precision}, \textbf{Recall}, \textbf{F1 macro y ponderado} y \textbf{AUC-ROC OvR macro}), reportamos las métricas oficiales de DiCo-NLI: \textbf{SoftCons} (proporción de pares reversibles con predicciones mutuamente compatibles, aunque incorrectas) y \textbf{HardCons} (proporción de pares reversibles donde ambas direcciones son simultáneamente correctas).
+La evaluación cubre todas las métricas estándar de clasificación (Accuracy, Precision, Recall, F1 macro, Weighted F1 y AUC-ROC OvR macro) junto con las métricas oficiales de DiCo-NLI: SoftCons (proporción de pares reversibles con predicciones mutuamente consistentes, aunque sean incorrectas) y HardCons (proporción de pares reversibles en los que ambas direcciones se predicen correctamente).
 
 % ============================================================================
 % 4. RESULTADOS Y COMPARATIVA DE MODELOS
 % ============================================================================
 \section{Resultados y Comparativa de Modelos}
 
-\subsection{Desempeño en Entrenamiento y Análisis de Generalización}
-La Tabla~\ref{tab:train_metrics} muestra las métricas en entrenamiento de los cuatro modelos clásicos (con simetrización) y su brecha frente a la prueba oficial (\texttt{dev}). Se observa un contraste revelador: mientras \texttt{Random Forest} en español ($\text{depth}=\text{None}$, Accuracy train $0.935$ vs.\ dev $0.597$, brecha $\Delta=0.338$), \texttt{HistGradientBoosting} ($d=6$, $\Delta=0.320$) y \texttt{Regresión Logística} con BoW ($\Delta=0.231$ en ES y $0.282$ en EN) memorizan patrones léxicos del entrenamiento, \textbf{SVM-RBF ($C=1.0$)} exhibe la menor brecha de sobreajuste en ambos idiomas ($\Delta=0.051$ en ES y $\Delta=0.052$ en EN), confirmando la eficacia del margen máximo sobre rasgos estandarizados de baja dimensión.
+\subsection{Desempeño en entrenamiento y brecha de generalización}
+La Tabla~\ref{tab:train_metrics} presenta las métricas en entrenamiento de los cuatro modelos clásicos (con simetrización) junto con la diferencia $\Delta\text{Acc} = \text{Acc}_{\text{train}} - \text{Acc}_{\text{dev}}$. Se observa que Random Forest sin límite de profundidad en español ($\Delta=0.338$), HistGradientBoosting ($d=6$, $\Delta=0.320$) y la Regresión Logística con BoW ($\Delta=0.231$ en español y $0.282$ en inglés) sobreajustan de manera notable los patrones léxicos del entrenamiento. En contraste, SVM-RBF ($C=1.0$) mantiene la brecha más pequeña en ambos idiomas ($\Delta=0.051$ en español y $0.052$ en inglés), mostrando un comportamiento más regularizado sobre los 26 rasgos estandarizados.
 
 \begin{table}[htbp]
 \centering
-\caption{Métricas en conjunto de entrenamiento limpio (con simetrización) y brecha de generalización ($\Delta\text{Acc} = \text{Acc}_{\text{train}} - \text{Acc}_{\text{dev}}$) para los modelos clásicos.}
+\caption{Métricas en entrenamiento limpio (con simetrización) y brecha de generalización ($\Delta\text{Acc} = \text{Acc}_{\text{train}} - \text{Acc}_{\text{dev}}$) para los modelos clásicos.}
 \label{tab:train_metrics}
 \scriptsize
 \begin{tabular}{@{}llcccccc@{}}
 \toprule
-\textbf{Pista} & \textbf{Modelo (+ sim.)} & \textbf{Acc.} & \textbf{F1 macro} & \textbf{WF1} & \textbf{AUC-ROC} & \textbf{HardCons} & $\boldsymbol{\Delta\text{Acc}}$ \\
+Pista & Modelo (+ sim.) & Acc. & F1 macro & WF1 & AUC-ROC & HardCons & $\Delta\text{Acc}$ \\
 \midrule
-\multirow{4}{*}{\textbf{Español}}
+\multirow{4}{*}{Español}
  & Reg.\ Logística ($C=3.0$) & 0.887 & 0.879 & 0.887 & 0.979 & 0.909 & 0.231 \\
  & HistGradientBoosting ($d=6$) & 0.910 & 0.905 & 0.910 & 0.989 & 0.912 & 0.320 \\
- & SVM-RBF ($C=1.0$) & 0.662 & 0.628 & 0.656 & 0.876 & 0.721 & \textbf{0.051} \\
+ & SVM-RBF ($C=1.0$) & 0.662 & 0.628 & 0.656 & 0.876 & 0.721 & 0.051 \\
  & Random Forest ($d=\text{None}$) & 0.935 & 0.934 & 0.935 & 0.994 & 0.936 & 0.338 \\
 \midrule
-\multirow{4}{*}{\textbf{Inglés}}
+\multirow{4}{*}{Inglés}
  & Reg.\ Logística ($C=3.0$) & 0.915 & 0.908 & 0.915 & 0.982 & 0.935 & 0.282 \\
  & HistGradientBoosting ($d=3$) & 0.767 & 0.746 & 0.765 & 0.940 & 0.803 & 0.161 \\
- & SVM-RBF ($C=1.0$) & 0.691 & 0.650 & 0.680 & 0.889 & 0.757 & \textbf{0.052} \\
+ & SVM-RBF ($C=1.0$) & 0.691 & 0.650 & 0.680 & 0.889 & 0.757 & 0.052 \\
  & Random Forest ($d=8$) & 0.737 & 0.707 & 0.731 & 0.921 & 0.788 & 0.095 \\
 \bottomrule
 \end{tabular}
 \end{table}
 
-\subsection{Comparativa Integral en Prueba Oficial (\texttt{dev}) --- Español e Inglés}
-Las Tablas~\ref{tab:dev_es} y \ref{tab:dev_en} resumen el desempeño de todos los modelos evaluados en el conjunto oficial \texttt{dev} ($n=660$ instancias, 383 pares), y la Figura~\ref{fig:comparativa} ilustra visualmente la comparativa entre familias.
+\subsection{Comparativa general en prueba oficial (\texttt{dev})}
+Las Tablas~\ref{tab:dev_es} y \ref{tab:dev_en} concentran las métricas en el conjunto oficial \texttt{dev} ($n=660$ instancias, 383 pares) para español e inglés, y la Figura~\ref{fig:comparativa} resume visualmente la comparación entre familias.
 
 \begin{table}[htbp]
 \centering
-\caption{Resultados en prueba oficial (\texttt{dev}, $n=660$) --- \textbf{Pista Español (Track 2)}. Los modelos Transformer reportan media de 5 semillas (13--17); en negrita el mejor resultado por columna.}
+\caption{Resultados en prueba oficial (\texttt{dev}, $n=660$) para la pista de Español (Track 2). Los modelos Transformer reportan el promedio de 5 semillas (13--17).}
 \label{tab:dev_es}
 \scriptsize
 \setlength{\tabcolsep}{3.6pt}
 \begin{tabular}{@{}lcccccccc@{}}
 \toprule
-\textbf{Modelo (Español)} & \textbf{Acc.} & \textbf{Prec.\ (M)} & \textbf{Rec.\ (M)} & \textbf{F1 (M)} & \textbf{WF1} & \textbf{AUC-ROC} & \textbf{SoftCons} & \textbf{HardCons} \\
+Modelo (Español) & Acc. & Prec.\ (M) & Rec.\ (M) & F1 (M) & WF1 & AUC-ROC & SoftCons & HardCons \\
 \midrule
 Reg.\ Logística ($C=3.0$) & 0.642 & 0.613 & 0.611 & 0.610 & 0.637 & 0.832 & 0.841 & 0.653 \\
 Reg.\ Logística ($C=3.0$) + sim. & 0.656 & 0.625 & 0.623 & 0.622 & 0.650 & 0.832 & 0.917 & 0.708 \\
 HistGradientBoosting ($d=6$) & 0.589 & 0.561 & 0.561 & 0.561 & 0.586 & 0.816 & 0.780 & 0.578 \\
 HistGradientBoosting ($d=6$) + sim. & 0.589 & 0.561 & 0.561 & 0.561 & 0.586 & 0.818 & 0.884 & 0.628 \\
 SVM-RBF ($C=1.0$) & 0.609 & 0.588 & 0.568 & 0.568 & 0.599 & 0.823 & 0.906 & 0.657 \\
-SVM-RBF ($C=1.0$) + sim. & 0.611 & 0.589 & 0.569 & 0.569 & 0.601 & 0.824 & \textbf{0.931} & 0.671 \\
+SVM-RBF ($C=1.0$) + sim. & 0.611 & 0.589 & 0.569 & 0.569 & 0.601 & 0.824 & 0.931 & 0.671 \\
 Random Forest ($d=\text{None}$) & 0.598 & 0.575 & 0.566 & 0.568 & 0.596 & 0.823 & 0.859 & 0.621 \\
 Random Forest ($d=\text{None}$) + sim. & 0.597 & 0.570 & 0.564 & 0.565 & 0.594 & 0.824 & 0.906 & 0.646 \\
 \midrule
 E1: BETO & 0.739 & 0.717 & 0.717 & 0.717 & 0.740 & 0.914 & 0.818 & 0.727 \\
-\textbf{E2: BETO + sim.\ (elegido)} & \textbf{0.745} & \textbf{0.723} & \textbf{0.722} & \textbf{0.722} & \textbf{0.745} & \textbf{0.916} & 0.908 & \textbf{0.783} \\
+E2: BETO + sim. (elegido) & 0.745 & 0.723 & 0.722 & 0.722 & 0.745 & 0.916 & 0.908 & 0.783 \\
 E3: BETO + KL ($\lambda=0.5$) & 0.743 & 0.720 & 0.721 & 0.720 & 0.744 & 0.914 & 0.832 & 0.739 \\
-E4: BETO + KL + sim. & \textbf{0.745} & 0.721 & \textbf{0.722} & 0.721 & \textbf{0.745} & \textbf{0.916} & 0.905 & 0.781 \\
+E4: BETO + KL + sim. & 0.745 & 0.721 & 0.722 & 0.721 & 0.745 & 0.916 & 0.905 & 0.781 \\
 \bottomrule
 \end{tabular}
 \end{table}
 
 \begin{table}[htbp]
 \centering
-\caption{Resultados en prueba oficial (\texttt{dev}, $n=660$) --- \textbf{Pista Inglés (Track 1)}. Media de 5 semillas para BERT; en negrita el mejor resultado por columna.}
+\caption{Resultados en prueba oficial (\texttt{dev}, $n=660$) para la pista de Inglés (Track 1). Los modelos Transformer reportan el promedio de 5 semillas (13--17).}
 \label{tab:dev_en}
 \scriptsize
 \setlength{\tabcolsep}{3.6pt}
 \begin{tabular}{@{}lcccccccc@{}}
 \toprule
-\textbf{Modelo (Inglés)} & \textbf{Acc.} & \textbf{Prec.\ (M)} & \textbf{Rec.\ (M)} & \textbf{F1 (M)} & \textbf{WF1} & \textbf{AUC-ROC} & \textbf{SoftCons} & \textbf{HardCons} \\
+Modelo (Inglés) & Acc. & Prec.\ (M) & Rec.\ (M) & F1 (M) & WF1 & AUC-ROC & SoftCons & HardCons \\
 \midrule
 Reg.\ Logística ($C=3.0$) & 0.638 & 0.612 & 0.606 & 0.607 & 0.634 & 0.847 & 0.863 & 0.668 \\
 Reg.\ Logística ($C=3.0$) + sim. & 0.633 & 0.605 & 0.602 & 0.603 & 0.630 & 0.847 & 0.906 & 0.682 \\
 HistGradientBoosting ($d=3$) & 0.611 & 0.580 & 0.578 & 0.578 & 0.607 & 0.831 & 0.827 & 0.621 \\
 HistGradientBoosting ($d=3$) + sim. & 0.606 & 0.576 & 0.574 & 0.574 & 0.604 & 0.831 & 0.892 & 0.653 \\
 SVM-RBF ($C=1.0$) & 0.638 & 0.599 & 0.589 & 0.582 & 0.623 & 0.853 & 0.924 & 0.711 \\
-SVM-RBF ($C=1.0$) + sim. & 0.639 & 0.600 & 0.590 & 0.583 & 0.623 & 0.853 & \textbf{0.946} & 0.722 \\
+SVM-RBF ($C=1.0$) + sim. & 0.639 & 0.600 & 0.590 & 0.583 & 0.623 & 0.853 & 0.946 & 0.722 \\
 Random Forest ($d=8$) & 0.638 & 0.609 & 0.601 & 0.601 & 0.633 & 0.849 & 0.888 & 0.682 \\
 Random Forest ($d=8$) + sim. & 0.642 & 0.620 & 0.605 & 0.607 & 0.636 & 0.849 & 0.935 & 0.704 \\
 \midrule
 E1: BERT & 0.712 & 0.684 & 0.684 & 0.682 & 0.712 & 0.898 & 0.776 & 0.703 \\
-\textbf{E2: BERT + sim.\ (elegido)} & \textbf{0.719} & \textbf{0.690} & \textbf{0.690} & \textbf{0.689} & \textbf{0.719} & \textbf{0.901} & 0.885 & \textbf{0.765} \\
+E2: BERT + sim. (elegido) & 0.719 & 0.690 & 0.690 & 0.689 & 0.719 & 0.901 & 0.885 & 0.765 \\
 E3: BERT + KL ($\lambda=0.5$) & 0.674 & 0.644 & 0.644 & 0.642 & 0.672 & 0.867 & 0.775 & 0.671 \\
 E4: BERT + KL + sim. & 0.681 & 0.649 & 0.650 & 0.647 & 0.678 & 0.871 & 0.889 & 0.731 \\
 \bottomrule
@@ -273,12 +275,12 @@ E4: BERT + KL + sim. & 0.681 & 0.649 & 0.650 & 0.647 & 0.678 & 0.871 & 0.889 & 0
 \begin{figure}[htbp]
     \centering
     \includegraphics[width=0.95\textwidth]{figuras/fig3_comparativa_modelos_es_en.png}
-    \caption{Comparativa de Accuracy, Weighted F1, AUC-ROC (macro) y HardCons en el conjunto oficial \texttt{dev} ($n=660$) para las pistas de español e inglés.}
+    \caption{Comparativa de Accuracy, Weighted F1, AUC-ROC (macro) y HardCons en el conjunto oficial \texttt{dev} ($n=660$) para español e inglés.}
     \label{fig:comparativa}
 \end{figure}
 
-\subsection{Gráficas Diagnósticas: Matrices de Confusión y Curvas ROC / Precision-Recall}
-La Figura~\ref{fig:cm} contrasta las matrices de confusión normalizadas del baseline \texttt{LR + sim.} frente al sistema ganador \texttt{E2 (BETO/BERT + sim.)}. En ambos idiomas, E2 elimina casi por completo las inversiones direccionales (\texttt{FORWARD} $\leftrightarrow$ \texttt{BACKWARD} cae a apenas $0.01$, equivalente a $2/165$ errores estables en ES y $4/179$ en EN) y eleva drásticamente el acierto en \texttt{EQUIVALENCE} (de $0.54 \to 0.72$ en ES y de $0.55 \to 0.64$ en EN) y en \texttt{NEGATIVE\_OTHER} (de $0.38 \to 0.56$ en ES y de $0.37 \to 0.49$ en EN).
+\subsection{Gráficas diagnósticas: matrices de confusión y curvas ROC / Precision-Recall}
+En la Figura~\ref{fig:cm} se comparan las matrices de confusión normalizadas del baseline \texttt{LR + sim.} contra el sistema E2 (\texttt{BETO/BERT + sim.}). En ambos idiomas E2 reduce las inversiones de dirección (\texttt{FORWARD} $\leftrightarrow$ \texttt{BACKWARD}) a 0.01, lo que equivale a apenas 2 de 165 errores estables en español y 4 de 179 en inglés. También mejora el acierto en \texttt{EQUIVALENCE} (de 0.54 a 0.72 en español y de 0.55 a 0.64 en inglés) y en \texttt{NEGATIVE\_OTHER} (de 0.38 a 0.56 en español y de 0.37 a 0.49 en inglés).
 
 \begin{figure}[htbp]
     \centering
@@ -287,34 +289,36 @@ La Figura~\ref{fig:cm} contrasta las matrices de confusión normalizadas del bas
     \label{fig:cm}
 \end{figure}
 
-Las Figuras~\ref{fig:roc_es} y \ref{fig:roc_en} muestran las curvas ROC (promedio Macro-OvR) de las cinco familias y las curvas Precision-Recall por clase para E2 (usando las probabilidades promediadas de las 5 semillas, que elevan el AUC a $0.924$ en ES y $0.916$ en EN). Se observa una separación nítida entre la familia Transformer y los cuatro clasificadores clásicos, que se agrupan estrechamente entre AUC $0.818$--$0.853$. Las curvas Precision-Recall confirman que \texttt{FORWARD} y \texttt{BACKWARD} alcanzan Average Precision (AP) superior a $0.90$, mientras que \texttt{NEGATIVE\_OTHER} es el cuello de botella principal (AP $= 0.606$ en ES y $0.479$ en EN).
+Las Figuras~\ref{fig:roc_es} y \ref{fig:roc_en} muestran las curvas ROC (promedio Macro-OvR) de las cinco familias y las curvas Precision-Recall por clase para E2. Al promediar las probabilidades de las 5 semillas, el AUC de E2 alcanza 0.924 en español y 0.916 en inglés, claramente por encima de los cuatro modelos clásicos (agrupados entre 0.818 y 0.853). En las curvas Precision-Recall se observa que \texttt{FORWARD} y \texttt{BACKWARD} superan un Average Precision (AP) de 0.90 en ambos idiomas, mientras que \texttt{NEGATIVE\_OTHER} concentra la mayor dificultad (AP de 0.606 en español y 0.479 en inglés).
 
 \begin{figure}[htbp]
     \centering
     \includegraphics[width=0.86\textwidth]{figuras/fig5_curvas_roc_pr_es.png}
-    \caption{Pista Español: curvas ROC Macro-OvR comparativas (izquierda) y curvas Precision-Recall por clase del modelo ganador E2 (derecha, probabilidades promediadas de 5 semillas).}
+    \caption{Pista Español: curvas ROC Macro-OvR comparativas (izquierda) y curvas Precision-Recall por clase del modelo E2 (derecha, probabilidades promediadas de 5 semillas).}
     \label{fig:roc_es}
 \end{figure}
 
 \begin{figure}[htbp]
     \centering
     \includegraphics[width=0.86\textwidth]{figuras/fig6_curvas_roc_pr_en.png}
-    \caption{Pista Inglés: curvas ROC Macro-OvR comparativas (izquierda) y curvas Precision-Recall por clase del modelo ganador E2 (derecha, probabilidades promediadas de 5 semillas).}
+    \caption{Pista Inglés: curvas ROC Macro-OvR comparativas (izquierda) y curvas Precision-Recall por clase del modelo E2 (derecha, probabilidades promediadas de 5 semillas).}
     \label{fig:roc_en}
 \end{figure}
 
-\subsection{Discusión Crítica: ¿Por qué E2 Resultó Superior?}
+\subsection{Discusión de resultados}
+Al analizar los resultados en conjunto se pueden identificar cuatro hallazgos principales sobre por qué E2 resultó el mejor sistema:
+
 \begin{enumerate}[leftmargin=1.4em, itemsep=2pt]
-    \item \textbf{Significancia estadística verificada por bootstrap pareado:} Sobre los 383 pares del \texttt{dev}, E2 supera significativamente a \texttt{LR + sim.} tanto en español ($+0.096$ WF1, IC 95\% $[0.053, 0.140]$; $+0.075$ HardCons, $[0.028, 0.122]$) como en inglés ($+0.089$ WF1, $[0.045, 0.134]$; $+0.083$ HardCons, $[0.032, 0.135]$).
-    \item \textbf{Ganancia semántica en pares sin inclusión léxica:} La Figura~\ref{fig:inc}B demuestra que en pares con inclusión léxica los modelos clásicos ya rozan $85$--$89\%$ de exactitud; la ventaja decisiva de E2 radica en los pares \textbf{sin inclusión léxica}, donde mejora casi idénticamente en ambos idiomas: \textbf{$+12.6$ puntos en español} ($56.3\% \to 68.9\%$) y \textbf{$+12.0$ puntos en inglés} ($53.4\% \to 65.4\%$).
-    \item \textbf{Simetrización en inferencia vs.\ pérdida KL:} La simetrización (E2 frente a E1) aporta $+0.056$ HardCons en ES y $+0.063$ en EN (IC 95\% excluye 0) sin degradar F1. En contraste, la pérdida KL (E3/E4) es estadísticamente indistinguible de E1/E2 en español ($\Delta\text{WF1} = -0.0002$) y perjudica el desempeño en inglés ($-0.041$ WF1, elevando la desviación estándar entre semillas de $0.020$ a $0.050$).
-    \item \textbf{Matiz entre clásicos y diagnóstico sesgo--varianza:} Aunque la Regresión Logística con BoW lidera entre los clásicos en español (WF1 $0.650$, HardCons $0.708$), en inglés \textbf{SVM-RBF + sim.} obtiene la mayor consistencia direccional de todos los clásicos (HardCons $0.722$, SoftCons $0.946$) y \textbf{Random Forest ($d=8$) + sim.} el mayor WF1 clásico ($0.636$). Además, un experimento intermedio con embeddings congelados de BETO + LR en \texttt{val} cayó por debajo del baseline léxico (WF1 $0.585$ vs.\ $0.653$), confirmando que el \textbf{ajuste fino completo} es indispensable. Finalmente, sobre \texttt{NEGATIVE\_OTHER} en validación (ES), tanto el ensamble de 3 semillas ($+0.010$ en $\text{F1}_{\text{NEG}}$, IC 95\% incluye 0) como la calibración de umbral por validación cruzada anidada ($0.590 \to 0.595$ media; $0.571$ en ensamble) resultaron no significativos, evidenciando que el techo en la clase negativa obedece a error irreducible y ruido de etiquetas más que a varianza o descalibración.
+    \item Significancia estadística: al aplicar bootstrap pareado sobre los 383 pares del conjunto \texttt{dev}, E2 supera de forma estadísticamente significativa a \texttt{LR + sim.} tanto en español (+0.096 en WF1, IC 95\% $[0.053, 0.140]$; +0.075 en HardCons, $[0.028, 0.122]$) como en inglés (+0.089 en WF1, $[0.045, 0.134]$; +0.083 en HardCons, $[0.032, 0.135]$).
+    \item Ganancia en pares sin inclusión léxica: como ilustra la Figura~\ref{fig:inc}B, cuando existe inclusión léxica los clasificadores clásicos ya alcanzan entre 85\% y 89\% de exactitud. La diferencia a favor de E2 proviene casi por completo de los pares sin inclusión léxica, donde la exactitud sube 12.6 puntos porcentuales en español (de 56.3\% a 68.9\%) y 12.0 puntos en inglés (de 53.4\% a 65.4\%).
+    \item Simetrización en inferencia frente a pérdida KL: simetrizar las probabilidades de E1 para obtener E2 aumenta HardCons en +0.056 en español y +0.063 en inglés (con IC 95\% que excluye cero) sin afectar F1. En cambio, agregar la pérdida KL durante el entrenamiento (E3 y E4) no produce mejoras en español ($\Delta\text{WF1} = -0.0002$) y deteriora el resultado en inglés ($-0.041$ en WF1, incrementando la desviación estándar entre semillas de 0.020 a 0.050).
+    \item Comportamiento de los modelos clásicos y análisis sesgo-varianza: entre los algoritmos clásicos, la Regresión Logística con BoW obtiene el mejor resultado en español (WF1 0.650, HardCons 0.708), pero en inglés SVM-RBF con simetrización consigue la mayor consistencia direccional (HardCons 0.722, SoftCons 0.946) y Random Forest ($d=8$) el mayor WF1 clásico (0.636). En una prueba intermedia con embeddings congelados de BETO y Regresión Logística sobre validación, el WF1 bajó a 0.585 frente a 0.653 del baseline léxico, lo que confirma que el ajuste fino completo es necesario. Finalmente, al revisar \texttt{NEGATIVE\_OTHER} en validación (español), ni un ensamble de 3 semillas (+0.010 en F1 negativo, IC 95\% incluye cero) ni la calibración de umbral por validación cruzada anidada ($0.590 \to 0.595$ en media; $0.571$ en ensamble) lograron ganancias claras, indicando que el límite en esa clase se debe sobre todo a error irreducible y ruido en las etiquetas.
 \end{enumerate}
 
 \begin{figure}[htbp]
     \centering
     \includegraphics[width=0.72\textwidth]{figuras/fig7_analisis_inclusion_errores.png}
-    \caption{(A) F1-score por clase comparando el baseline clásico y E2 en ambos idiomas; (B) exactitud desglosada en pares con y sin inclusión léxica.}
+    \caption{(A) F1-score por clase comparando el baseline clásico y E2 en ambos idiomas; (B) exactitud separada en pares con y sin inclusión léxica.}
     \label{fig:inc}
 \end{figure}
 
@@ -324,14 +328,14 @@ Las Figuras~\ref{fig:roc_es} y \ref{fig:roc_en} muestran las curvas ROC (promedi
 \section{Conclusiones y Trabajo Futuro}
 
 \subsection{Conclusiones}
-El proyecto cumplió integralmente con el desarrollo de un flujo reproducible de clasificación supervisada sobre DiCo-NLI en español e inglés. Los resultados permiten extraer cuatro conclusiones principales: (i) una auditoría cuidadosa del EDA es esencial para evitar fugas de datos sutiles (\texttt{reverse\_pair\_id} y pares repetidos entre entrenamiento y prueba); (ii) los cuatro modelos clásicos sobre rasgos léxicos establecen una línea base sólida y rápida en CPU (Accuracy $0.59$--$0.66$, AUC-ROC $0.82$--$0.85$), destacando SVM-RBF por su baja brecha de sobreajuste y alta consistencia estructural; (iii) el ajuste fino completo de encoders monolingües combinado con simetrización en inferencia (\textbf{E2: BETO/BERT + sim.}) constituye el modelo superior en ambos idiomas, logrando ganancias estadísticamente significativas de $+9$ puntos en WF1 y $+8$ puntos en HardCons impulsadas por comprensión semántica real; y (iv) el post-procesamiento simétrico domina a la regularización KL durante el entrenamiento al ser más simple, estable y efectivo.
+A partir de la evaluación comparativa en español e inglés se obtienen cuatro conclusiones concretas. En primer lugar, la revisión exploratoria resultó determinante para prevenir fugas de datos sutiles asociadas a \texttt{reverse\_pair\_id} y a pares repetidos entre entrenamiento y prueba. En segundo lugar, los cuatro clasificadores clásicos sobre rasgos léxicos ofrecen una línea base rápida en CPU (Accuracy entre 0.59 y 0.66, AUC-ROC entre 0.82 y 0.85), donde SVM-RBF destaca por su menor brecha de sobreajuste y buena consistencia en inglés. En tercer lugar, el ajuste fino completo de BETO y BERT combinado con simetrización en inferencia (E2) constituye la mejor opción en ambos idiomas, con mejoras significativas cercanas a 9 puntos en WF1 y 8 puntos en HardCons impulsadas por comprensión semántica en pares sin inclusión léxica. Por último, el post-procesamiento simétrico resultó más simple, estable y efectivo que la penalización KL durante el entrenamiento.
 
-\subsection{Limitaciones y Trabajo Futuro}
-Entre las limitaciones identificadas destacan: (1) la simetrización en inferencia requiere acceso al identificador de par (\texttt{pair\_id}) para agrupar $(t_1, t_2)$ y $(t_2, t_1)$, lo cual es válido en el protocolo de evaluación por pares pero debe declararse explícitamente; (2) la clase minoritaria \texttt{NEGATIVE\_OTHER} y la frontera entre \texttt{EQUIVALENCE} e implicación unidireccional concentran la mayoría de los errores residuales; y (3) el ajuste fino de Transformers demanda aceleración GPU/MPS para iterar rápidamente ($\approx 1$ min/corrida frente a $\approx 29$ min en CPU). Como trabajo futuro se propone:
+\subsection{Limitaciones y trabajo futuro}
+La principal limitación operativa es que la simetrización en inferencia requiere agrupar las dos direcciones mediante \texttt{pair\_id}, supuesto válido en la evaluación por pares pero que debe declararse de forma explícita. Además, la clase \texttt{NEGATIVE\_OTHER} y la frontera entre \texttt{EQUIVALENCE} e implicación unidireccional siguen concentrando la mayoría de los errores, y el ajuste fino de Transformers requiere GPU o MPS para mantener tiempos de entrenamiento razonables (alrededor de 1 minuto por corrida frente a cerca de 29 minutos en CPU). Como líneas de trabajo futuro se sugiere:
 \begin{itemize}[leftmargin=1.4em, itemsep=1pt]
-    \item Evaluar arquitecturas más expresivas y multilingües (\texttt{RoBERTa-large}, \texttt{DeBERTa-v3}, \texttt{XLM-RoBERTa}) y transferencia cruzada español--inglés.
-    \item Aplicar calibración de temperatura, funciones de pérdida focales (\textit{Focal Loss}) o minado de negativos duros (\textit{hard negative mining}) para elevar el F1 de \texttt{NEGATIVE\_OTHER}.
-    \item Explorar destilación de conocimiento de E2 hacia modelos compactos para reducir la latencia de inferencia en CPU preservando la consistencia direccional.
+    \item Evaluar encoders más grandes o multilingües (\texttt{RoBERTa-large}, \texttt{DeBERTa-v3}, \texttt{XLM-RoBERTa}) y explorar transferencia cruzada entre español e inglés.
+    \item Probar calibración de temperatura, pérdida focal (Focal Loss) o minado de ejemplos negativos difíciles para mejorar el desempeño en \texttt{NEGATIVE\_OTHER}.
+    \item Aplicar destilación de conocimiento desde E2 hacia modelos más ligeros para reducir la latencia en CPU sin perder consistencia direccional.
 \end{itemize}
 
 \end{document}
